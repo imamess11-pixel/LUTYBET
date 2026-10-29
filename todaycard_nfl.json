@@ -1,314 +1,97 @@
 [
- {
-    "gameId": "855f58fad5f0f14b239f4f63df27998b",
-    "sport": "nfl",
-    "away_team": "Seattle Seahawks",
-    "home_team": "Denver Broncos",
-    "commence_time": "2026-10-16T03:15:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Seattle Seahawks",
-    "favorite_odds": -125,
-    "underdog": "Denver Broncos",
-    "underdog_odds": 118,
-    "moneyline": {
-      "Denver Broncos": 118,
-      "Seattle Seahawks": -125
-    },
-    "runline": {
-      "Denver Broncos +1.5": -105,
-      "Seattle Seahawks -1.5": -105
-    },
-    "totals": {
-      "Over 42": -107,
-      "Under 42": -107
-    },
-    "alt_runline": {
-      "Denver Broncos +2.5": -110,
-      "Seattle Seahawks -2.5": -110
-    },
-    "alt_totals": {
-      "Over 42.5": -105,
-      "Under 42.5": -110
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
   {
-    "gameId": "57418b2cf5aca558b3c98eafac1e264a",
-    "sport": "nfl",
-    "away_team": "Houston Texans",
-    "home_team": "Jacksonville Jaguars",
-    "commence_time": "2026-10-18T16:30:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Jacksonville Jaguars",
-    "favorite_odds": -154,
-    "underdog": "Houston Texans",
-    "underdog_odds": 145,
-    "moneyline": {
-      "Houston Texans": 145,
-      "Jacksonville Jaguars": -154
-    },
-    "runline": {
-      "Houston Texans +3": -102,
-      "Jacksonville Jaguars -3": -105
-    },
-    "totals": {
-      "Over 43": -107,
-      "Under 43": -107
-    },
-    "alt_runline": {
-      "Houston Texans +2.5": 100,
-      "Jacksonville Jaguars -2.5": -122
-    },
-    "alt_totals": {
-      "Over 43.5": -110,
-      "Under 43.5": -110,
-      "Over 42.5": -110,
-      "Under 42.5": -110
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "7c312fdf24fb35f58b0e07c2932cc997",
-    "sport": "nfl",
-    "away_team": "Chicago Bears",
-    "home_team": "Atlanta Falcons",
-    "commence_time": "2026-10-18T20:00:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Chicago Bears",
-    "favorite_odds": -122,
-    "underdog": "Atlanta Falcons",
-    "underdog_odds": 112,
-    "moneyline": {
-      "Atlanta Falcons": 112,
-      "Chicago Bears": -122
-    },
-    "runline": {
-      "Atlanta Falcons +1.5": 100,
-      "Chicago Bears -1.5": -110
-    },
-    "totals": {
-      "Over 47": -107,
-      "Under 47": -107
-    },
-    "alt_runline": {
-
-    },
-    "alt_totals": {
-      "Over 47.5": -110,
-      "Under 47.5": -110,
-      "Over 46.5": -115,
-      "Under 46.5": -105
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "e86227938fd3cf008fc5648fb5128344",
-    "sport": "nfl",
-    "away_team": "Baltimore Ravens",
-    "home_team": "Cleveland Browns",
-    "commence_time": "2026-10-18T20:00:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Baltimore Ravens",
-    "favorite_odds": -142,
-    "underdog": "Cleveland Browns",
-    "underdog_odds": 136,
-    "moneyline": {
-      "Baltimore Ravens": -142,
-      "Cleveland Browns": 136
-    },
-    "runline": {
-      "Baltimore Ravens -2.5": -105,
-      "Cleveland Browns +2.5": -102
-    },
-    "totals": {
-      "Over 40": -107,
-      "Under 40": -107
-    },
-    "alt_runline": {
-      "Baltimore Ravens -3": -110,
-      "Cleveland Browns +3": -110
-    },
-    "alt_totals": {
-      "Over 40.5": -110,
-      "Under 40.5": -110,
-      "Over 41.5": -102,
-      "Under 41.5": -120
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "caca2d752fe1a1779029082e95332fcc",
+    "gameId": "ab2865e9f2d4b012de8bc6fb6de11a7c",
     "sport": "nfl",
     "away_team": "Carolina Panthers",
-    "home_team": "Philadelphia Eagles",
-    "commence_time": "2026-10-18T20:00:00.000Z",
+    "home_team": "Green Bay Packers",
+    "commence_time": "2026-10-30T03:15:00.000Z",
     "status": "scheduled",
     "is_live": false,
-    "favorite": "Philadelphia Eagles",
-    "favorite_odds": -122,
+    "favorite": "Green Bay Packers",
+    "favorite_odds": -180,
     "underdog": "Carolina Panthers",
-    "underdog_odds": 114,
+    "underdog_odds": 170,
     "moneyline": {
-      "Carolina Panthers": 114,
-      "Philadelphia Eagles": -122
+      "Carolina Panthers": 170,
+      "Green Bay Packers": -180
     },
     "runline": {
-      "Carolina Panthers +2": -105,
-      "Philadelphia Eagles -2": -105
+      "Carolina Panthers +3.5": -105,
+      "Green Bay Packers -3.5": -104
     },
     "totals": {
-      "Over 42.5": -107,
-      "Under 42.5": -107
+      "Over 47": -103,
+      "Under 47": -108
     },
     "alt_runline": {
-      "Carolina Panthers +2.5": -110,
-      "Philadelphia Eagles -2.5": -110,
-      "Carolina Panthers +1.5": -110,
-      "Philadelphia Eagles -1.5": -110
+      "Carolina Panthers -5.5": 277,
+      "Carolina Panthers -4.5": 253,
+      "Carolina Panthers -3.5": 225,
+      "Carolina Panthers -2.5": 174,
+      "Carolina Panthers -1.5": 160,
+      "Carolina Panthers +1.5": 145,
+      "Carolina Panthers +2.5": 130,
+      "Carolina Panthers +4.5": -125,
+      "Carolina Panthers +5.5": -139,
+      "Green Bay Packers +5.5": -420,
+      "Green Bay Packers +4.5": -375,
+      "Green Bay Packers +3.5": -315,
+      "Green Bay Packers +2.5": -230,
+      "Green Bay Packers +1.5": -210,
+      "Green Bay Packers -1.5": -176,
+      "Green Bay Packers -2.5": -160,
+      "Green Bay Packers -4.5": -102,
+      "Green Bay Packers -5.5": 108,
+      "Carolina Panthers +3.5": -109,
+      "Green Bay Packers -3.5": -112,
+      "Carolina Panthers -4": 245,
+      "Carolina Panthers +6": -155,
+      "Carolina Panthers -3": 210,
+      "Carolina Panthers -2": 190,
+      "Carolina Panthers -1": 170,
+      "Carolina Panthers -6": 320,
+      "Carolina Panthers +2": 140,
+      "Carolina Panthers +1": 145,
+      "Carolina Panthers +3": 106,
+      "Carolina Panthers -5": 275,
+      "Carolina Panthers +4": -117,
+      "Carolina Panthers +5": -132,
+      "Green Bay Packers +4": -345,
+      "Green Bay Packers -6": 123,
+      "Green Bay Packers +3": -286,
+      "Green Bay Packers +2": -225,
+      "Green Bay Packers +1": -200,
+      "Green Bay Packers +6": -500,
+      "Green Bay Packers -2": -175,
+      "Green Bay Packers -1": -186,
+      "Green Bay Packers -3": -129,
+      "Green Bay Packers +5": -400,
+      "Green Bay Packers -4": -105,
+      "Green Bay Packers -5": 108
     },
     "alt_totals": {
-      "Over 43.5": -115,
-      "Under 43.5": -105
+      "Over 46.5": -125,
+      "Under 46.5": 100,
+      "Over 44.5": -130,
+      "Over 45.5": -115,
+      "Over 47.5": 110,
+      "Over 48.5": 125,
+      "Over 49.5": 140,
+      "Under 44.5": 126,
+      "Under 45.5": 112,
+      "Under 47.5": -118,
+      "Under 48.5": -130,
+      "Under 49.5": -148,
+      "Over 47": 105,
+      "Over 48": 100,
+      "Over 49": 110,
+      "Over 46": -110,
+      "Over 45": -120,
+      "Under 47": -108,
+      "Under 48": -130,
+      "Under 49": -145,
+      "Under 46": -102,
+      "Under 45": 110
     },
     "innings_1": {
       "moneyline": {
@@ -347,512 +130,98 @@
     }
   },
   {
-    "gameId": "84aa9e190e625d7e9cd67e1f157a45b4",
-    "sport": "nfl",
-    "away_team": "Tennessee Titans",
-    "home_team": "Indianapolis Colts",
-    "commence_time": "2026-10-18T20:00:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Indianapolis Colts",
-    "favorite_odds": -298,
-    "underdog": "Tennessee Titans",
-    "underdog_odds": 245,
-    "moneyline": {
-      "Indianapolis Colts": -298,
-      "Tennessee Titans": 245
-    },
-    "runline": {
-      "Indianapolis Colts -7": 100,
-      "Tennessee Titans +7": -110
-    },
-    "totals": {
-      "Over 43.5": -107,
-      "Under 43.5": -107
-    },
-    "alt_runline": {
-      "Indianapolis Colts -6.5": -110,
-      "Tennessee Titans +6.5": -110
-    },
-    "alt_totals": {
-      "Over 44.5": -110,
-      "Under 44.5": -110
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "0b0b582b32b09ab6ff6664ffae0c9653",
-    "sport": "nfl",
-    "away_team": "New York Jets",
-    "home_team": "New England Patriots",
-    "commence_time": "2026-10-18T20:00:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "New England Patriots",
-    "favorite_odds": -320,
-    "underdog": "New York Jets",
-    "underdog_odds": 270,
-    "moneyline": {
-      "New England Patriots": -320,
-      "New York Jets": 270
-    },
-    "runline": {
-      "New England Patriots -7": 100,
-      "New York Jets +7": -110
-    },
-    "totals": {
-      "Over 42.5": -107,
-      "Under 42.5": -107
-    },
-    "alt_runline": {
-
-    },
-    "alt_totals": {
-      "Over 43.5": -105,
-      "Under 43.5": -105
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "1cf74afd313e9fd300e1462012b174cb",
-    "sport": "nfl",
-    "away_team": "New Orleans Saints",
-    "home_team": "New York Giants",
-    "commence_time": "2026-10-18T20:00:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "New Orleans Saints",
-    "favorite_odds": -118,
-    "underdog": "New York Giants",
-    "underdog_odds": 100,
-    "moneyline": {
-      "New Orleans Saints": -118,
-      "New York Giants": 100
-    },
-    "runline": {
-      "New Orleans Saints -1.5": -105,
-      "New York Giants +1.5": -105
-    },
-    "totals": {
-      "Over 44.5": -107,
-      "Under 44.5": -105
-    },
-    "alt_runline": {
-
-    },
-    "alt_totals": {
-      "Over 45.5": -110,
-      "Under 45.5": -110
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "27f3994841ce8081c0b7349cf3d1e3d7",
-    "sport": "nfl",
-    "away_team": "Pittsburgh Steelers",
-    "home_team": "Tampa Bay Buccaneers",
-    "commence_time": "2026-10-18T20:00:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Pittsburgh Steelers",
-    "favorite_odds": -138,
-    "underdog": "Tampa Bay Buccaneers",
-    "underdog_odds": 130,
-    "moneyline": {
-      "Pittsburgh Steelers": -138,
-      "Tampa Bay Buccaneers": 130
-    },
-    "runline": {
-      "Pittsburgh Steelers -2.5": -110,
-      "Tampa Bay Buccaneers +2.5": 100
-    },
-    "totals": {
-      "Over 39": -107,
-      "Under 39": -107
-    },
-    "alt_runline": {
-      "Pittsburgh Steelers -3": -102,
-      "Tampa Bay Buccaneers +3": -118
-    },
-    "alt_totals": {
-      "Over 39.5": -110,
-      "Under 39.5": -110,
-      "Over 38.5": -110,
-      "Under 38.5": -110
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "3729ac6d2a66b642850caf2044cdc658",
+    "gameId": "9255ca8f32aea590d00aa57de79f6bb6",
     "sport": "nfl",
     "away_team": "Arizona Cardinals",
-    "home_team": "Los Angeles Rams",
-    "commence_time": "2026-10-18T23:05:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Los Angeles Rams",
-    "favorite_odds": -625,
-    "underdog": "Arizona Cardinals",
-    "underdog_odds": 530,
-    "moneyline": {
-      "Arizona Cardinals": 530,
-      "Los Angeles Rams": -625
-    },
-    "runline": {
-      "Arizona Cardinals +10.5": -105,
-      "Los Angeles Rams -10.5": -105
-    },
-    "totals": {
-      "Over 50.5": -107,
-      "Under 50.5": -107
-    },
-    "alt_runline": {
-      "Arizona Cardinals +11.5": -105,
-      "Los Angeles Rams -11.5": -115
-    },
-    "alt_totals": {
-      "Over 51.5": -105,
-      "Under 51.5": -115
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "45b2690b350ed45145c7a716b18e8e66",
-    "sport": "nfl",
-    "away_team": "Buffalo Bills",
-    "home_team": "Las Vegas Raiders",
-    "commence_time": "2026-10-18T23:25:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Buffalo Bills",
-    "favorite_odds": -225,
-    "underdog": "Las Vegas Raiders",
-    "underdog_odds": 205,
-    "moneyline": {
-      "Buffalo Bills": -225,
-      "Las Vegas Raiders": 205
-    },
-    "runline": {
-      "Buffalo Bills -4.5": -105,
-      "Las Vegas Raiders +4.5": -102
-    },
-    "totals": {
-      "Over 51": -107,
-      "Under 51": -107
-    },
-    "alt_runline": {
-
-    },
-    "alt_totals": {
-      "Over 51.5": -108,
-      "Under 51.5": -110
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "20fefae8c296247460ba5773caa42218",
-    "sport": "nfl",
-    "away_team": "Los Angeles Chargers",
-    "home_team": "Kansas City Chiefs",
-    "commence_time": "2026-10-18T23:25:00.000Z",
-    "status": "scheduled",
-    "is_live": false,
-    "favorite": "Kansas City Chiefs",
-    "favorite_odds": -395,
-    "underdog": "Los Angeles Chargers",
-    "underdog_odds": 350,
-    "moneyline": {
-      "Kansas City Chiefs": -395,
-      "Los Angeles Chargers": 350
-    },
-    "runline": {
-      "Kansas City Chiefs -7.5": -105,
-      "Los Angeles Chargers +7.5": -105
-    },
-    "totals": {
-      "Over 44.5": -102,
-      "Under 44.5": -113
-    },
-    "alt_runline": {
-
-    },
-    "alt_totals": {
-      "Over 45.5": -110,
-      "Under 45.5": -110
-    },
-    "innings_1": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "innings_5": {
-      "moneyline": {
-
-      },
-      "runline": {
-
-      },
-      "totals": {
-
-      }
-    },
-    "team_totals": [],
-    "player_props": {
-      "hits": [],
-      "hr": [],
-      "rbi": [],
-      "bases": []
-    },
-    "pitcher_props": {
-      "strikeouts": [],
-      "outs": [],
-      "earned_runs": [],
-      "hits_allowed": []
-    }
-  },
-  {
-    "gameId": "82fd5a159fa130e67abab93a9537f70b",
-    "sport": "nfl",
-    "away_team": "Dallas Cowboys",
-    "home_team": "Green Bay Packers",
-    "commence_time": "2026-10-19T03:20:00.000Z",
+    "home_team": "Dallas Cowboys",
+    "commence_time": "2026-11-01T21:00:00.000Z",
     "status": "scheduled",
     "is_live": false,
     "favorite": "Dallas Cowboys",
-    "favorite_odds": -132,
-    "underdog": "Green Bay Packers",
-    "underdog_odds": 120,
+    "favorite_odds": -305,
+    "underdog": "Arizona Cardinals",
+    "underdog_odds": 295,
     "moneyline": {
-      "Dallas Cowboys": -132,
-      "Green Bay Packers": 120
+      "Arizona Cardinals": 295,
+      "Dallas Cowboys": -305
     },
     "runline": {
-      "Dallas Cowboys -2": -105,
-      "Green Bay Packers +2": -105
+      "Arizona Cardinals +7": -105,
+      "Dallas Cowboys -7": -103
     },
     "totals": {
-      "Over 51.5": -107,
-      "Under 51.5": -107
+      "Over 54.5": -109,
+      "Under 54.5": -104
     },
     "alt_runline": {
-      "Dallas Cowboys -2.5": -110,
-      "Green Bay Packers +2.5": -110,
-      "Dallas Cowboys -1.5": -115,
-      "Green Bay Packers +1.5": -105
+      "Arizona Cardinals -9.5": 720,
+      "Arizona Cardinals -8.5": 690,
+      "Arizona Cardinals -7.5": 630,
+      "Arizona Cardinals -6.5": 502,
+      "Arizona Cardinals -5.5": 449,
+      "Arizona Cardinals -4.5": 408,
+      "Arizona Cardinals +4.5": 132,
+      "Arizona Cardinals +5.5": 116,
+      "Arizona Cardinals +6.5": -106,
+      "Arizona Cardinals +7.5": -135,
+      "Arizona Cardinals +8.5": -149,
+      "Arizona Cardinals +9.5": -159,
+      "Dallas Cowboys +9.5": -1840,
+      "Dallas Cowboys +8.5": -1680,
+      "Dallas Cowboys +7.5": -1400,
+      "Dallas Cowboys +6.5": -940,
+      "Dallas Cowboys +5.5": -1000,
+      "Dallas Cowboys +4.5": -900,
+      "Dallas Cowboys -4.5": -154,
+      "Dallas Cowboys -5.5": -140,
+      "Dallas Cowboys -6.5": -125,
+      "Dallas Cowboys -7.5": 101,
+      "Dallas Cowboys -8.5": 112,
+      "Dallas Cowboys -9.5": 119,
+      "Arizona Cardinals +6": 112,
+      "Arizona Cardinals -9": 1050,
+      "Arizona Cardinals -7": 900,
+      "Arizona Cardinals +5": 128,
+      "Arizona Cardinals +8": -134,
+      "Arizona Cardinals +7": -110,
+      "Arizona Cardinals +9": -148,
+      "Arizona Cardinals -5": 650,
+      "Arizona Cardinals -6": 700,
+      "Arizona Cardinals -8": 1000,
+      "Dallas Cowboys -6": -139,
+      "Dallas Cowboys +9": -2500,
+      "Dallas Cowboys +7": -2000,
+      "Dallas Cowboys -5": -159,
+      "Dallas Cowboys -8": 108,
+      "Dallas Cowboys -7": -113,
+      "Dallas Cowboys -9": 118,
+      "Dallas Cowboys +5": -1115,
+      "Dallas Cowboys +6": -1430,
+      "Dallas Cowboys +8": -2500
     },
     "alt_totals": {
-      "Over 50.5": -115,
-      "Under 50.5": -105
+      "Over 52.5": -140,
+      "Over 53.5": -128,
+      "Over 55.5": 102,
+      "Over 56.5": 112,
+      "Under 52.5": 115,
+      "Under 53.5": 105,
+      "Under 55.5": -125,
+      "Under 56.5": -135,
+      "Over 54.5": -110,
+      "Under 54.5": -108,
+      "Over 54": -125,
+      "Over 55": -108,
+      "Over 52": -150,
+      "Over 56": 100,
+      "Over 57": 115,
+      "Over 53": -135,
+      "Under 54": 100,
+      "Under 55": -120,
+      "Under 52": 115,
+      "Under 56": -130,
+      "Under 57": -150,
+      "Under 53": 110
     },
     "innings_1": {
       "moneyline": {
@@ -891,36 +260,1528 @@
     }
   },
   {
-    "gameId": "f122527f003276d3bca19efa48c902c1",
+    "gameId": "921859689f5f8b3b8b1caf4248bdb1ec",
     "sport": "nfl",
-    "away_team": "Washington Commanders",
-    "home_team": "San Francisco 49ers",
-    "commence_time": "2026-10-20T03:15:00.000Z",
+    "away_team": "Atlanta Falcons",
+    "home_team": "Tampa Bay Buccaneers",
+    "commence_time": "2026-11-01T21:00:00.000Z",
     "status": "scheduled",
     "is_live": false,
-    "favorite": "San Francisco 49ers",
-    "favorite_odds": -390,
-    "underdog": "Washington Commanders",
-    "underdog_odds": 330,
+    "favorite": "Tampa Bay Buccaneers",
+    "favorite_odds": -130,
+    "underdog": "Atlanta Falcons",
+    "underdog_odds": 125,
     "moneyline": {
-      "San Francisco 49ers": -390,
-      "Washington Commanders": 330
+      "Atlanta Falcons": 125,
+      "Tampa Bay Buccaneers": -130
     },
     "runline": {
-      "San Francisco 49ers -7.5": -105,
-      "Washington Commanders +7.5": -105
+      "Atlanta Falcons +2.5": -101,
+      "Tampa Bay Buccaneers -2.5": -106
     },
     "totals": {
-      "Over 49.5": -105,
-      "Under 49.5": -107
+      "Over 43.5": -107,
+      "Under 43.5": -105
     },
     "alt_runline": {
-      "San Francisco 49ers -7": -115,
-      "Washington Commanders +7": -105
+      "Atlanta Falcons +2": 100,
+      "Tampa Bay Buccaneers -2": -120,
+      "Atlanta Falcons -4.5": 207,
+      "Atlanta Falcons -3.5": 185,
+      "Atlanta Falcons -2.5": 132,
+      "Atlanta Falcons -1.5": 124,
+      "Atlanta Falcons +1.5": 107,
+      "Atlanta Falcons +3.5": -152,
+      "Atlanta Falcons +4.5": -174,
+      "Tampa Bay Buccaneers +4.5": -290,
+      "Tampa Bay Buccaneers +3.5": -256,
+      "Tampa Bay Buccaneers +2.5": -170,
+      "Tampa Bay Buccaneers +1.5": -156,
+      "Tampa Bay Buccaneers -1.5": -129,
+      "Tampa Bay Buccaneers -3.5": 114,
+      "Tampa Bay Buccaneers -4.5": 130,
+      "Atlanta Falcons +2.5": -107,
+      "Tampa Bay Buccaneers -2.5": -108,
+      "Atlanta Falcons +1": 114,
+      "Atlanta Falcons +4": -159,
+      "Atlanta Falcons -5": 240,
+      "Atlanta Falcons -2": 135,
+      "Atlanta Falcons -3": 170,
+      "Atlanta Falcons +3": -127,
+      "Atlanta Falcons +5": -182,
+      "Atlanta Falcons -4": 210,
+      "Atlanta Falcons -1": 130,
+      "Atlanta Falcons -0.5": 123,
+      "Atlanta Falcons +0.5": 120,
+      "Tampa Bay Buccaneers -1": -135,
+      "Tampa Bay Buccaneers -4": 130,
+      "Tampa Bay Buccaneers +5": -335,
+      "Tampa Bay Buccaneers +2": -182,
+      "Tampa Bay Buccaneers +3": -240,
+      "Tampa Bay Buccaneers -3": 105,
+      "Tampa Bay Buccaneers -5": 145,
+      "Tampa Bay Buccaneers +4": -305,
+      "Tampa Bay Buccaneers +1": -160,
+      "Tampa Bay Buccaneers +0.5": -152,
+      "Tampa Bay Buccaneers -0.5": -148
     },
     "alt_totals": {
-      "Over 50.5": -110,
-      "Under 50.5": -110
+      "Over 44": -108,
+      "Under 44": -110,
+      "Over 44.5": -104,
+      "Under 44.5": -122,
+      "Over 41.5": -150,
+      "Over 42.5": -142,
+      "Over 43.5": -120,
+      "Over 45.5": 106,
+      "Under 41.5": 124,
+      "Under 42.5": 113,
+      "Under 43.5": -104,
+      "Under 45.5": -133,
+      "Over 45": 100,
+      "Over 46": 110,
+      "Over 43": -135,
+      "Over 42": -145,
+      "Over 41": -165,
+      "Under 45": -130,
+      "Under 46": -145,
+      "Under 43": 105,
+      "Under 42": 115,
+      "Under 41": 125
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "c93c421e5fa46031a43162d111d981d0",
+    "sport": "nfl",
+    "away_team": "Baltimore Ravens",
+    "home_team": "Buffalo Bills",
+    "commence_time": "2026-11-01T21:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Buffalo Bills",
+    "favorite_odds": -165,
+    "underdog": "Baltimore Ravens",
+    "underdog_odds": 150,
+    "moneyline": {
+      "Baltimore Ravens": 150,
+      "Buffalo Bills": -165
+    },
+    "runline": {
+      "Baltimore Ravens +3": 101,
+      "Buffalo Bills -3": -110
+    },
+    "totals": {
+      "Over 54.5": -105,
+      "Under 54.5": -107
+    },
+    "alt_runline": {
+      "Baltimore Ravens -5.5": 270,
+      "Baltimore Ravens -4.5": 250,
+      "Baltimore Ravens -3.5": 215,
+      "Baltimore Ravens -2.5": 170,
+      "Baltimore Ravens -1.5": 150,
+      "Baltimore Ravens +1.5": 125,
+      "Baltimore Ravens +2.5": 115,
+      "Baltimore Ravens +3.5": -125,
+      "Baltimore Ravens +4.5": -143,
+      "Baltimore Ravens +5.5": -162,
+      "Buffalo Bills +5.5": -400,
+      "Buffalo Bills +4.5": -345,
+      "Buffalo Bills +3.5": -295,
+      "Buffalo Bills +2.5": -210,
+      "Buffalo Bills +1.5": -190,
+      "Buffalo Bills -1.5": -155,
+      "Buffalo Bills -2.5": -145,
+      "Buffalo Bills -3.5": 102,
+      "Buffalo Bills -4.5": 115,
+      "Buffalo Bills -5.5": 130,
+      "Baltimore Ravens +4": -136,
+      "Baltimore Ravens +3": -107,
+      "Baltimore Ravens -2": 155,
+      "Baltimore Ravens -3": 195,
+      "Baltimore Ravens -4": 235,
+      "Baltimore Ravens +1": 135,
+      "Baltimore Ravens -0.5": 135,
+      "Baltimore Ravens +0.5": 132,
+      "Baltimore Ravens +2": 120,
+      "Baltimore Ravens -5": 265,
+      "Baltimore Ravens -1": 145,
+      "Baltimore Ravens +5": -155,
+      "Buffalo Bills -4": 110,
+      "Buffalo Bills -3": -114,
+      "Buffalo Bills +2": -205,
+      "Buffalo Bills +3": -265,
+      "Buffalo Bills +4": -335,
+      "Buffalo Bills -1": -157,
+      "Buffalo Bills +0.5": -175,
+      "Buffalo Bills -0.5": -165,
+      "Buffalo Bills -2": -145,
+      "Buffalo Bills +5": -385,
+      "Buffalo Bills +1": -182,
+      "Buffalo Bills -5": 123
+    },
+    "alt_totals": {
+      "Over 52.5": -135,
+      "Over 53.5": -125,
+      "Over 55.5": 105,
+      "Over 56.5": 115,
+      "Under 52.5": 108,
+      "Under 53.5": -102,
+      "Under 55.5": -132,
+      "Under 56.5": -145,
+      "Over 54.5": -110,
+      "Under 54.5": -113,
+      "Over 53": -130,
+      "Over 54": -112,
+      "Over 52": -145,
+      "Over 55": 100,
+      "Over 56": 110,
+      "Over 57": 115,
+      "Under 53": 100,
+      "Under 54": -105,
+      "Under 52": 110,
+      "Under 55": -130,
+      "Under 56": -140,
+      "Under 57": -155
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "9c5d8f57e0ba0fbd9ef436c1f0898f99",
+    "sport": "nfl",
+    "away_team": "Tennessee Titans",
+    "home_team": "Cincinnati Bengals",
+    "commence_time": "2026-11-01T21:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Cincinnati Bengals",
+    "favorite_odds": -600,
+    "underdog": "Tennessee Titans",
+    "underdog_odds": 501,
+    "moneyline": {
+      "Cincinnati Bengals": -600,
+      "Tennessee Titans": 501
+    },
+    "runline": {
+      "Cincinnati Bengals -11.5": -105,
+      "Tennessee Titans +11.5": -105
+    },
+    "totals": {
+      "Over 46.5": -107,
+      "Under 46.5": -102
+    },
+    "alt_runline": {
+      "Cincinnati Bengals -11": -112,
+      "Tennessee Titans +11": -108,
+      "Cincinnati Bengals -12": -103,
+      "Tennessee Titans +12": -118,
+      "Cincinnati Bengals -12.5": -104,
+      "Tennessee Titans +12.5": -122,
+      "Cincinnati Bengals +10.5": -10000,
+      "Cincinnati Bengals +9.5": -10000,
+      "Cincinnati Bengals -9.5": -149,
+      "Cincinnati Bengals -10.5": -128,
+      "Cincinnati Bengals -13.5": 106,
+      "Tennessee Titans -10.5": 1220,
+      "Tennessee Titans -9.5": 1100,
+      "Tennessee Titans +9.5": 116,
+      "Tennessee Titans +10.5": -104,
+      "Tennessee Titans +13.5": -136,
+      "Cincinnati Bengals -11.5": -113,
+      "Cincinnati Bengals +11.5": -20000,
+      "Cincinnati Bengals +12.5": -20000,
+      "Cincinnati Bengals +13.5": -50000,
+      "Tennessee Titans +11.5": -113,
+      "Tennessee Titans -11.5": 2200,
+      "Tennessee Titans -12.5": 2500,
+      "Tennessee Titans -13.5": 3000,
+      "Cincinnati Bengals -13": 108,
+      "Cincinnati Bengals -10": -129,
+      "Cincinnati Bengals -14": 128,
+      "Cincinnati Bengals -9": -143,
+      "Tennessee Titans +13": -125,
+      "Tennessee Titans +10": 105,
+      "Tennessee Titans +14": -155,
+      "Tennessee Titans +9": 117
+    },
+    "alt_totals": {
+      "Over 44.5": -135,
+      "Over 45.5": -125,
+      "Over 47.5": 105,
+      "Over 48.5": 117,
+      "Under 44.5": 120,
+      "Under 45.5": 106,
+      "Under 47.5": -125,
+      "Under 48.5": -146,
+      "Over 46.5": -112,
+      "Under 46.5": -104,
+      "Over 47": -105,
+      "Over 46": -120,
+      "Over 48": 110,
+      "Over 45": -135,
+      "Over 49": 120,
+      "Over 44": -155,
+      "Under 47": -120,
+      "Under 46": -108,
+      "Under 48": -140,
+      "Under 45": 105,
+      "Under 49": -160,
+      "Under 44": 115
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "ab5ab731ab655bd6308bc7a922275518",
+    "sport": "nfl",
+    "away_team": "Cleveland Browns",
+    "home_team": "Pittsburgh Steelers",
+    "commence_time": "2026-11-01T21:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Pittsburgh Steelers",
+    "favorite_odds": -188,
+    "underdog": "Cleveland Browns",
+    "underdog_odds": 165,
+    "moneyline": {
+      "Cleveland Browns": 165,
+      "Pittsburgh Steelers": -188
+    },
+    "runline": {
+      "Cleveland Browns +3.5": -110,
+      "Pittsburgh Steelers -3.5": -105
+    },
+    "totals": {
+      "Over 39.5": -105,
+      "Under 39.5": -109
+    },
+    "alt_runline": {
+      "Cleveland Browns +3": 104,
+      "Pittsburgh Steelers -3": -125,
+      "Cleveland Browns -5.5": 275,
+      "Cleveland Browns -4.5": 250,
+      "Cleveland Browns -3.5": 220,
+      "Cleveland Browns -2.5": 185,
+      "Cleveland Browns -1.5": 170,
+      "Cleveland Browns +1.5": 138,
+      "Cleveland Browns +2.5": 124,
+      "Cleveland Browns +4.5": -129,
+      "Cleveland Browns +5.5": -141,
+      "Pittsburgh Steelers +5.5": -420,
+      "Pittsburgh Steelers +4.5": -360,
+      "Pittsburgh Steelers +3.5": -295,
+      "Pittsburgh Steelers +2.5": -225,
+      "Pittsburgh Steelers +1.5": -210,
+      "Pittsburgh Steelers -1.5": -180,
+      "Pittsburgh Steelers -2.5": -160,
+      "Pittsburgh Steelers -4.5": 105,
+      "Pittsburgh Steelers -5.5": 115,
+      "Cleveland Browns +3.5": -112,
+      "Pittsburgh Steelers -3.5": -109,
+      "Cleveland Browns +4": -120,
+      "Cleveland Browns +5": -136,
+      "Cleveland Browns -6": 310,
+      "Cleveland Browns +6": -157,
+      "Cleveland Browns -4": 240,
+      "Cleveland Browns +2": 130,
+      "Cleveland Browns -1": 170,
+      "Cleveland Browns +1": 143,
+      "Cleveland Browns -3": 205,
+      "Cleveland Browns -2": 170,
+      "Cleveland Browns -5": 270,
+      "Pittsburgh Steelers -4": -103,
+      "Pittsburgh Steelers -5": 110,
+      "Pittsburgh Steelers +6": -480,
+      "Pittsburgh Steelers -6": 128,
+      "Pittsburgh Steelers +4": -345,
+      "Pittsburgh Steelers -2": -152,
+      "Pittsburgh Steelers +1": -205,
+      "Pittsburgh Steelers -1": -182,
+      "Pittsburgh Steelers +3": -275,
+      "Pittsburgh Steelers +2": -220,
+      "Pittsburgh Steelers +5": -400
+    },
+    "alt_totals": {
+      "Over 39": -118,
+      "Under 39": -110,
+      "Over 37.5": -130,
+      "Over 38.5": -120,
+      "Over 40.5": 110,
+      "Over 41.5": 126,
+      "Under 37.5": 106,
+      "Under 38.5": -104,
+      "Under 40.5": -135,
+      "Under 41.5": -158,
+      "Over 39.5": -106,
+      "Under 39.5": -110,
+      "Over 38": -125,
+      "Over 40": 100,
+      "Over 37": -150,
+      "Over 41": 115,
+      "Over 42": 125,
+      "Under 38": 100,
+      "Under 40": -130,
+      "Under 37": 115,
+      "Under 41": -145,
+      "Under 42": -165
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "52e7ee9c42525e6deec02da32dc2fad8",
+    "sport": "nfl",
+    "away_team": "Minnesota Vikings",
+    "home_team": "Detroit Lions",
+    "commence_time": "2026-11-01T21:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Detroit Lions",
+    "favorite_odds": -170,
+    "underdog": "Minnesota Vikings",
+    "underdog_odds": 157,
+    "moneyline": {
+      "Detroit Lions": -170,
+      "Minnesota Vikings": 157
+    },
+    "runline": {
+      "Detroit Lions -3": -120,
+      "Minnesota Vikings +3": 100
+    },
+    "totals": {
+      "Over 46": -107,
+      "Under 46": -107
+    },
+    "alt_runline": {
+      "Detroit Lions -3.5": -104,
+      "Minnesota Vikings +3.5": -118,
+      "Detroit Lions +5.5": -385,
+      "Detroit Lions +4.5": -335,
+      "Detroit Lions +3.5": -305,
+      "Detroit Lions +2.5": -210,
+      "Detroit Lions +1.5": -190,
+      "Detroit Lions -1.5": -157,
+      "Detroit Lions -2.5": -144,
+      "Detroit Lions -4.5": 110,
+      "Detroit Lions -5.5": 120,
+      "Minnesota Vikings -5.5": 270,
+      "Minnesota Vikings -4.5": 240,
+      "Minnesota Vikings -3.5": 216,
+      "Minnesota Vikings -2.5": 161,
+      "Minnesota Vikings -1.5": 147,
+      "Minnesota Vikings +1.5": 126,
+      "Minnesota Vikings +2.5": 114,
+      "Minnesota Vikings +4.5": -136,
+      "Minnesota Vikings +5.5": -152,
+      "Detroit Lions -2": -155,
+      "Detroit Lions +1": -186,
+      "Detroit Lions +4": -315,
+      "Detroit Lions -4": 104,
+      "Detroit Lions +3": -275,
+      "Detroit Lions -3": -130,
+      "Detroit Lions -1": -165,
+      "Detroit Lions +0.5": -180,
+      "Detroit Lions +5": -375,
+      "Detroit Lions +2": -205,
+      "Detroit Lions -5": 117,
+      "Detroit Lions -0.5": -180,
+      "Minnesota Vikings +2": 120,
+      "Minnesota Vikings -1": 150,
+      "Minnesota Vikings -4": 230,
+      "Minnesota Vikings +4": -127,
+      "Minnesota Vikings -3": 210,
+      "Minnesota Vikings +3": -104,
+      "Minnesota Vikings +1": 133,
+      "Minnesota Vikings -0.5": 143,
+      "Minnesota Vikings -5": 255,
+      "Minnesota Vikings -2": 165,
+      "Minnesota Vikings +5": -143,
+      "Minnesota Vikings +0.5": 143
+    },
+    "alt_totals": {
+      "Over 46.5": -104,
+      "Under 46.5": -120,
+      "Over 45.5": -115,
+      "Under 45.5": -108,
+      "Over 43.5": -150,
+      "Over 44.5": -130,
+      "Over 47.5": 112,
+      "Over 48.5": 126,
+      "Under 43.5": 120,
+      "Under 44.5": 103,
+      "Under 47.5": -135,
+      "Under 48.5": -156,
+      "Over 46": -108,
+      "Over 45": -125,
+      "Over 47": 100,
+      "Over 44": -140,
+      "Over 48": 115,
+      "Under 46": -110,
+      "Under 45": -105,
+      "Under 47": -130,
+      "Under 44": 110,
+      "Under 48": -150
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "159dbf0253dd2038eda2212f84387f0c",
+    "sport": "nfl",
+    "away_team": "Indianapolis Colts",
+    "home_team": "Jacksonville Jaguars",
+    "commence_time": "2026-11-01T21:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Jacksonville Jaguars",
+    "favorite_odds": -485,
+    "underdog": "Indianapolis Colts",
+    "underdog_odds": 390,
+    "moneyline": {
+      "Indianapolis Colts": 390,
+      "Jacksonville Jaguars": -485
+    },
+    "runline": {
+      "Indianapolis Colts +10": -103,
+      "Jacksonville Jaguars -10": -107
+    },
+    "totals": {
+      "Over 46.5": -106,
+      "Under 46.5": -107
+    },
+    "alt_runline": {
+      "Indianapolis Colts +9.5": -108,
+      "Jacksonville Jaguars -9.5": -124,
+      "Indianapolis Colts -12.5": 1300,
+      "Indianapolis Colts -11.5": 1200,
+      "Indianapolis Colts -10.5": 1120,
+      "Indianapolis Colts -9.5": 980,
+      "Indianapolis Colts -8.5": 930,
+      "Indianapolis Colts -7.5": 860,
+      "Indianapolis Colts +7.5": 111,
+      "Indianapolis Colts +8.5": 100,
+      "Indianapolis Colts +10.5": -127,
+      "Indianapolis Colts +11.5": -138,
+      "Indianapolis Colts +12.5": -150,
+      "Jacksonville Jaguars +12.5": -10000,
+      "Jacksonville Jaguars +11.5": -10000,
+      "Jacksonville Jaguars +10.5": -7900,
+      "Jacksonville Jaguars +9.5": -4300,
+      "Jacksonville Jaguars +8.5": -3600,
+      "Jacksonville Jaguars +7.5": -2800,
+      "Jacksonville Jaguars -7.5": -148,
+      "Jacksonville Jaguars -8.5": -132,
+      "Jacksonville Jaguars -10.5": -105,
+      "Jacksonville Jaguars -11.5": 106,
+      "Jacksonville Jaguars -12.5": 114,
+      "Indianapolis Colts +9": 105,
+      "Indianapolis Colts +10": -110,
+      "Indianapolis Colts +12": -135,
+      "Indianapolis Colts +8": 115,
+      "Indianapolis Colts +11": -130,
+      "Jacksonville Jaguars -9": -118,
+      "Jacksonville Jaguars -10": -105,
+      "Jacksonville Jaguars -12": 120,
+      "Jacksonville Jaguars -8": -130,
+      "Jacksonville Jaguars -11": 110
+    },
+    "alt_totals": {
+      "Over 44.5": -135,
+      "Over 45.5": -122,
+      "Over 47.5": 106,
+      "Over 48.5": 122,
+      "Under 44.5": 108,
+      "Under 45.5": -104,
+      "Under 47.5": -130,
+      "Under 48.5": -150,
+      "Over 46.5": -110,
+      "Under 46.5": -108,
+      "Over 46": -120,
+      "Over 47": -105,
+      "Over 45": -135,
+      "Over 48": 110,
+      "Over 44": -155,
+      "Over 49": 120,
+      "Under 46": -108,
+      "Under 47": -120,
+      "Under 45": 105,
+      "Under 48": -145,
+      "Under 44": 115,
+      "Under 49": -160
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "98f1b121b793977434c046e76c707145",
+    "sport": "nfl",
+    "away_team": "Las Vegas Raiders",
+    "home_team": "New York Jets",
+    "commence_time": "2026-11-01T21:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "New York Jets",
+    "favorite_odds": -118,
+    "underdog": "Las Vegas Raiders",
+    "underdog_odds": 108,
+    "moneyline": {
+      "Las Vegas Raiders": 108,
+      "New York Jets": -118
+    },
+    "runline": {
+      "Las Vegas Raiders +1": 101,
+      "New York Jets -1": -110
+    },
+    "totals": {
+      "Over 45.5": -110,
+      "Under 45.5": -104
+    },
+    "alt_runline": {
+      "Las Vegas Raiders +1.5": -111,
+      "New York Jets -1.5": -115,
+      "Las Vegas Raiders -3.5": 150,
+      "Las Vegas Raiders -2.5": 121,
+      "Las Vegas Raiders -1.5": 116,
+      "Las Vegas Raiders +2.5": -122,
+      "Las Vegas Raiders +3.5": -167,
+      "New York Jets +3.5": -195,
+      "New York Jets +2.5": -143,
+      "New York Jets +1.5": -132,
+      "New York Jets -2.5": -101,
+      "New York Jets -3.5": 133,
+      "Las Vegas Raiders +2": -121,
+      "Las Vegas Raiders -1": 104,
+      "Las Vegas Raiders -2": 114,
+      "Las Vegas Raiders +0.5": -105,
+      "Las Vegas Raiders 0": -104,
+      "Las Vegas Raiders +3": -148,
+      "Las Vegas Raiders -0.5": -103,
+      "Las Vegas Raiders -3": 135,
+      "Las Vegas Raiders +1": -110,
+      "New York Jets -2": 100,
+      "New York Jets +1": -127,
+      "New York Jets +2": -139,
+      "New York Jets -0.5": -117,
+      "New York Jets 0": -118,
+      "New York Jets -3": 120,
+      "New York Jets +0.5": -120,
+      "New York Jets +3": -175,
+      "New York Jets -1": -110
+    },
+    "alt_totals": {
+      "Over 43.5": -150,
+      "Over 44.5": -130,
+      "Over 46.5": -104,
+      "Over 47.5": 112,
+      "Under 43.5": 118,
+      "Under 44.5": 102,
+      "Under 46.5": -120,
+      "Under 47.5": -135,
+      "Over 45.5": -115,
+      "Under 45.5": -111,
+      "Over 44": -145,
+      "Over 45": -125,
+      "Over 46": -115,
+      "Over 47": 100,
+      "Over 48": 115,
+      "Under 44": 110,
+      "Under 45": -105,
+      "Under 46": -115,
+      "Under 47": -130,
+      "Under 48": -150
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "2ff84d3f6053d083c8c0a5bebf7cdd4c",
+    "sport": "nfl",
+    "away_team": "Los Angeles Chargers",
+    "home_team": "Los Angeles Rams",
+    "commence_time": "2026-11-02T00:05:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Los Angeles Rams",
+    "favorite_odds": -270,
+    "underdog": "Los Angeles Chargers",
+    "underdog_odds": 255,
+    "moneyline": {
+      "Los Angeles Chargers": 255,
+      "Los Angeles Rams": -270
+    },
+    "runline": {
+      "Los Angeles Chargers +6.5": -102,
+      "Los Angeles Rams -6.5": -103
+    },
+    "totals": {
+      "Over 44.5": -113,
+      "Under 44.5": -102
+    },
+    "alt_runline": {
+      "Los Angeles Chargers +7": -118,
+      "Los Angeles Rams -7": 100,
+      "Los Angeles Chargers -8.5": 630,
+      "Los Angeles Chargers -7.5": 575,
+      "Los Angeles Chargers -6.5": 600,
+      "Los Angeles Chargers -5.5": 430,
+      "Los Angeles Chargers -4.5": 400,
+      "Los Angeles Chargers +4.5": 125,
+      "Los Angeles Chargers +5.5": 114,
+      "Los Angeles Chargers +7.5": -142,
+      "Los Angeles Chargers +8.5": -158,
+      "Los Angeles Rams +8.5": -1420,
+      "Los Angeles Rams +7.5": -1180,
+      "Los Angeles Rams +6.5": -1100,
+      "Los Angeles Rams +5.5": -835,
+      "Los Angeles Rams +4.5": -715,
+      "Los Angeles Rams -4.5": -157,
+      "Los Angeles Rams -5.5": -139,
+      "Los Angeles Rams -7.5": 107,
+      "Los Angeles Rams -8.5": 118,
+      "Los Angeles Chargers +6.5": -108,
+      "Los Angeles Rams -6.5": -118,
+      "Los Angeles Chargers +6": 106,
+      "Los Angeles Chargers +4": 135,
+      "Los Angeles Chargers -5": 425,
+      "Los Angeles Chargers +5": 120,
+      "Los Angeles Chargers -4": 390,
+      "Los Angeles Chargers +8": -143,
+      "Los Angeles Chargers +9": -159,
+      "Los Angeles Rams -6": -125,
+      "Los Angeles Rams -4": -167,
+      "Los Angeles Rams +5": -770,
+      "Los Angeles Rams -5": -150,
+      "Los Angeles Rams +4": -670,
+      "Los Angeles Rams -8": 125,
+      "Los Angeles Rams -9": 130
+    },
+    "alt_totals": {
+      "Over 45": -110,
+      "Under 45": -110,
+      "Over 45.5": -104,
+      "Under 45.5": -120,
+      "Over 42.5": -162,
+      "Over 43.5": -135,
+      "Over 44.5": -118,
+      "Over 46.5": 106,
+      "Under 42.5": 126,
+      "Under 43.5": 108,
+      "Under 44.5": -108,
+      "Under 46.5": -130,
+      "Over 44": -130,
+      "Over 43": -150,
+      "Over 42": -175,
+      "Over 46": -105,
+      "Over 47": 110,
+      "Under 44": 100,
+      "Under 43": 115,
+      "Under 42": 130,
+      "Under 46": -125,
+      "Under 47": -145
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "f2a036d5edf483a277880014861e78ad",
+    "sport": "nfl",
+    "away_team": "Kansas City Chiefs",
+    "home_team": "Denver Broncos",
+    "commence_time": "2026-11-02T00:25:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Kansas City Chiefs",
+    "favorite_odds": -118,
+    "underdog": "Denver Broncos",
+    "underdog_odds": 102,
+    "moneyline": {
+      "Denver Broncos": 102,
+      "Kansas City Chiefs": -118
+    },
+    "runline": {
+      "Denver Broncos +1": 100,
+      "Kansas City Chiefs -1": -110
+    },
+    "totals": {
+      "Over 40.5": -107,
+      "Under 40.5": -105
+    },
+    "alt_runline": {
+      "Denver Broncos 0": 104,
+      "Kansas City Chiefs 0": -125,
+      "Denver Broncos +1.5": -110,
+      "Kansas City Chiefs -1.5": -115,
+      "Denver Broncos +3.5": -175,
+      "Denver Broncos +2.5": -120,
+      "Denver Broncos -1.5": 110,
+      "Denver Broncos -2.5": 115,
+      "Denver Broncos -3.5": 150,
+      "Kansas City Chiefs -3.5": 130,
+      "Kansas City Chiefs -2.5": -102,
+      "Kansas City Chiefs +1.5": -139,
+      "Kansas City Chiefs +2.5": -150,
+      "Kansas City Chiefs +3.5": -200,
+      "Denver Broncos +1": -105,
+      "Denver Broncos +3": -139,
+      "Denver Broncos -0.5": 105,
+      "Denver Broncos -1": 108,
+      "Denver Broncos +0.5": 104,
+      "Denver Broncos -2": 110,
+      "Denver Broncos -3": 135,
+      "Denver Broncos +2": -115,
+      "Kansas City Chiefs -1": -117,
+      "Kansas City Chiefs -3": 115,
+      "Kansas City Chiefs +0.5": -129,
+      "Kansas City Chiefs +1": -134,
+      "Kansas City Chiefs -0.5": -127,
+      "Kansas City Chiefs +2": -145,
+      "Kansas City Chiefs +3": -180,
+      "Kansas City Chiefs -2": -108
+    },
+    "alt_totals": {
+      "Over 38.5": -145,
+      "Over 39.5": -130,
+      "Over 41.5": 100,
+      "Over 42.5": 110,
+      "Under 38.5": 128,
+      "Under 39.5": 112,
+      "Under 41.5": -122,
+      "Under 42.5": -136,
+      "Over 40.5": -110,
+      "Under 40.5": -104,
+      "Over 41": -105,
+      "Over 42": 105,
+      "Over 43": 115,
+      "Over 40": -125,
+      "Over 39": -140,
+      "Over 38": -160,
+      "Under 41": -120,
+      "Under 42": -135,
+      "Under 43": -155,
+      "Under 40": -105,
+      "Under 39": 110,
+      "Under 38": 120
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "05405af79752f5e742cdf50b61f6745e",
+    "sport": "nfl",
+    "away_team": "New England Patriots",
+    "home_team": "Miami Dolphins",
+    "commence_time": "2026-11-02T00:25:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "New England Patriots",
+    "favorite_odds": -310,
+    "underdog": "Miami Dolphins",
+    "underdog_odds": 275,
+    "moneyline": {
+      "Miami Dolphins": 275,
+      "New England Patriots": -310
+    },
+    "runline": {
+      "Miami Dolphins +7": -110,
+      "New England Patriots -7": 101
+    },
+    "totals": {
+      "Over 43": -110,
+      "Under 43": -104
+    },
+    "alt_runline": {
+      "Miami Dolphins +9.5": -163,
+      "Miami Dolphins +8.5": -152,
+      "Miami Dolphins +7.5": -132,
+      "Miami Dolphins +6.5": -104,
+      "Miami Dolphins +5.5": 116,
+      "Miami Dolphins +4.5": 128,
+      "Miami Dolphins -4.5": 442,
+      "Miami Dolphins -5.5": 520,
+      "Miami Dolphins -6.5": 557,
+      "Miami Dolphins -7.5": 690,
+      "Miami Dolphins -8.5": 750,
+      "Miami Dolphins -9.5": 800,
+      "New England Patriots -9.5": 122,
+      "New England Patriots -8.5": 114,
+      "New England Patriots -7.5": 102,
+      "New England Patriots -6.5": -123,
+      "New England Patriots -5.5": -148,
+      "New England Patriots -4.5": -158,
+      "New England Patriots +4.5": -770,
+      "New England Patriots +5.5": -900,
+      "New England Patriots +6.5": -1100,
+      "New England Patriots +7.5": -1667,
+      "New England Patriots +8.5": -2000,
+      "New England Patriots +9.5": -2400,
+      "Miami Dolphins +5": 120,
+      "Miami Dolphins -6": 700,
+      "Miami Dolphins +9": -159,
+      "Miami Dolphins +7": -115,
+      "Miami Dolphins +6": 107,
+      "Miami Dolphins -7": 850,
+      "Miami Dolphins -9": 1000,
+      "Miami Dolphins -8": 950,
+      "Miami Dolphins +8": -143,
+      "Miami Dolphins -5": 600,
+      "New England Patriots -5": -150,
+      "New England Patriots +6": -1250,
+      "New England Patriots -9": 128,
+      "New England Patriots -7": -107,
+      "New England Patriots -6": -132,
+      "New England Patriots +7": -1667,
+      "New England Patriots +9": -2500,
+      "New England Patriots +8": -2000,
+      "New England Patriots -8": 116,
+      "New England Patriots +5": -1000
+    },
+    "alt_totals": {
+      "Over 43.5": -108,
+      "Under 43.5": -118,
+      "Over 40.5": -160,
+      "Over 41.5": -135,
+      "Over 42.5": -125,
+      "Over 44.5": 106,
+      "Over 45.5": 120,
+      "Under 40.5": 129,
+      "Under 41.5": 112,
+      "Under 42.5": 100,
+      "Under 44.5": -135,
+      "Under 45.5": -150,
+      "Over 45": 110,
+      "Over 44": 100,
+      "Over 43": -110,
+      "Over 42": -130,
+      "Over 41": -145,
+      "Under 45": -145,
+      "Under 44": -130,
+      "Under 43": -108,
+      "Under 42": 105,
+      "Under 41": 110
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "b9c60db63b1a19ad319f24b33c0defe8",
+    "sport": "nfl",
+    "away_team": "Philadelphia Eagles",
+    "home_team": "Washington Commanders",
+    "commence_time": "2026-11-02T04:20:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Washington Commanders",
+    "favorite_odds": -250,
+    "underdog": "Philadelphia Eagles",
+    "underdog_odds": 223,
+    "moneyline": {
+      "Philadelphia Eagles": 223,
+      "Washington Commanders": -250
+    },
+    "runline": {
+      "Philadelphia Eagles +6": -104,
+      "Washington Commanders -6": -106
+    },
+    "totals": {
+      "Over 40": -107,
+      "Under 40": -105
+    },
+    "alt_runline": {
+      "Philadelphia Eagles +5.5": -107,
+      "Washington Commanders -5.5": -124,
+      "Philadelphia Eagles -8.5": 514,
+      "Philadelphia Eagles -7.5": 470,
+      "Philadelphia Eagles -6.5": 391,
+      "Philadelphia Eagles -5.5": 348,
+      "Philadelphia Eagles -4.5": 318,
+      "Philadelphia Eagles -3.5": 281,
+      "Philadelphia Eagles +3.5": 117,
+      "Philadelphia Eagles +4.5": 104,
+      "Philadelphia Eagles +6.5": -120,
+      "Philadelphia Eagles +7.5": -147,
+      "Philadelphia Eagles +8.5": -163,
+      "Washington Commanders +8.5": -970,
+      "Washington Commanders +7.5": -850,
+      "Washington Commanders +6.5": -650,
+      "Washington Commanders +5.5": -551,
+      "Washington Commanders +4.5": -500,
+      "Washington Commanders +3.5": -400,
+      "Washington Commanders -3.5": -154,
+      "Washington Commanders -4.5": -136,
+      "Washington Commanders -6.5": -111,
+      "Washington Commanders -7.5": 111,
+      "Washington Commanders -8.5": 122,
+      "Philadelphia Eagles -6": 390,
+      "Philadelphia Eagles +7": -145,
+      "Philadelphia Eagles -4": 310,
+      "Philadelphia Eagles +8": -175,
+      "Philadelphia Eagles +4": 110,
+      "Philadelphia Eagles +6": -115,
+      "Philadelphia Eagles +5": -103,
+      "Philadelphia Eagles -5": 340,
+      "Washington Commanders +6": -670,
+      "Washington Commanders -7": 118,
+      "Washington Commanders +4": -480,
+      "Washington Commanders -8": 143,
+      "Washington Commanders -4": -136,
+      "Washington Commanders -6": -106,
+      "Washington Commanders -5": -120,
+      "Washington Commanders +5": -560
+    },
+    "alt_totals": {
+      "Over 40.5": -106,
+      "Under 40.5": -120,
+      "Over 37.5": -155,
+      "Over 38.5": -140,
+      "Over 39.5": -125,
+      "Over 41.5": 108,
+      "Over 42.5": 120,
+      "Under 37.5": 122,
+      "Under 38.5": 110,
+      "Under 39.5": 100,
+      "Under 41.5": -135,
+      "Under 42.5": -150,
+      "Over 41": 100,
+      "Over 40": -110,
+      "Over 42": 110,
+      "Over 39": -135,
+      "Over 38": -145,
+      "Under 41": -125,
+      "Under 40": -108,
+      "Under 42": -145,
+      "Under 39": 105,
+      "Under 38": 110
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "7d664fbcd39350e559d83c0068ba7169",
+    "sport": "nfl",
+    "away_team": "Chicago Bears",
+    "home_team": "Seattle Seahawks",
+    "commence_time": "2026-11-03T04:20:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Seattle Seahawks",
+    "favorite_odds": -168,
+    "underdog": "Chicago Bears",
+    "underdog_odds": 150,
+    "moneyline": {
+      "Chicago Bears": 150,
+      "Seattle Seahawks": -168
+    },
+    "runline": {
+      "Chicago Bears +3": 100,
+      "Seattle Seahawks -3": -110
+    },
+    "totals": {
+      "Over 46.5": -107,
+      "Under 46.5": -107
+    },
+    "alt_runline": {
+      "Chicago Bears -5.5": 267,
+      "Chicago Bears -4.5": 240,
+      "Chicago Bears -3.5": 215,
+      "Chicago Bears -2.5": 165,
+      "Chicago Bears -1.5": 150,
+      "Chicago Bears +1.5": 124,
+      "Chicago Bears +2.5": 110,
+      "Chicago Bears +3.5": -122,
+      "Chicago Bears +4.5": -141,
+      "Chicago Bears +5.5": -159,
+      "Seattle Seahawks +5.5": -375,
+      "Seattle Seahawks +4.5": -335,
+      "Seattle Seahawks +3.5": -286,
+      "Seattle Seahawks +2.5": -210,
+      "Seattle Seahawks +1.5": -186,
+      "Seattle Seahawks -1.5": -156,
+      "Seattle Seahawks -2.5": -140,
+      "Seattle Seahawks -3.5": -104,
+      "Seattle Seahawks -4.5": 108,
+      "Seattle Seahawks -5.5": 120,
+      "Chicago Bears -1": 155,
+      "Chicago Bears -3": 190,
+      "Chicago Bears +2": 115,
+      "Chicago Bears +4": -132,
+      "Chicago Bears +1": 130,
+      "Chicago Bears -5": 255,
+      "Chicago Bears -4": 230,
+      "Chicago Bears +5": -152,
+      "Chicago Bears +0.5": 133,
+      "Chicago Bears -0.5": 138,
+      "Chicago Bears +3": -106,
+      "Chicago Bears -2": 155,
+      "Seattle Seahawks +1": -180,
+      "Seattle Seahawks +3": -250,
+      "Seattle Seahawks -2": -139,
+      "Seattle Seahawks -4": 108,
+      "Seattle Seahawks -1": -162,
+      "Seattle Seahawks +5": -360,
+      "Seattle Seahawks +4": -315,
+      "Seattle Seahawks -5": 123,
+      "Seattle Seahawks -0.5": -167,
+      "Seattle Seahawks +0.5": -177,
+      "Seattle Seahawks -3": -115,
+      "Seattle Seahawks +2": -200
+    },
+    "alt_totals": {
+      "Over 44.5": -140,
+      "Over 45.5": -125,
+      "Over 47.5": 102,
+      "Over 48.5": 116,
+      "Under 44.5": 112,
+      "Under 45.5": 100,
+      "Under 47.5": -130,
+      "Under 48.5": -145,
+      "Over 46.5": -110,
+      "Under 46.5": -108,
+      "Over 47": -108,
+      "Over 46": -120,
+      "Over 48": 105,
+      "Over 45": -135,
+      "Over 49": 120,
+      "Over 44": -155,
+      "Under 47": -120,
+      "Under 46": -108,
+      "Under 48": -140,
+      "Under 45": 100,
+      "Under 49": -160,
+      "Under 44": 115
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [],
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "c75744790b7acf6260c78ba5e739c0e5",
+    "sport": "nfl",
+    "away_team": "Jacksonville Jaguars",
+    "home_team": "Baltimore Ravens",
+    "commence_time": "2026-11-06T04:15:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Baltimore Ravens",
+    "favorite_odds": -154,
+    "underdog": "Jacksonville Jaguars",
+    "underdog_odds": 130,
+    "moneyline": {
+      "Baltimore Ravens": -154,
+      "Jacksonville Jaguars": 130
+    },
+    "runline": {
+      "Baltimore Ravens -3": 100,
+      "Jacksonville Jaguars +3": -109
+    },
+    "totals": {
+      "Over 49": -107,
+      "Under 49": -107
+    },
+    "alt_runline": {
+      "Baltimore Ravens -3": -107,
+      "Jacksonville Jaguars +3": -114
+    },
+    "alt_totals": {
+      "Over 48.5": -110,
+      "Under 48.5": -105
     },
     "innings_1": {
       "moneyline": {
