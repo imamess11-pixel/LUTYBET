@@ -991,8 +991,8 @@ body{
 const LEAGUES = {
   mlb:           { label: "MLB",           category: "baseball", todaycard: "./todaycard.json",          movements: "./movements.json" },
   npb:           { label: "NPB (Japan)",   category: "baseball", todaycard: "./todaycard_npb.json",      movements: "./movements_npb.json" },
-  nfl:           { label: "NFL Week 6",           category: "football", todaycard: "./todaycard_nfl.json",      movements: "./movements_nfl.json" },
-  
+  nfl:           { label: "NFL",           category: "football", todaycard: "./todaycard_nfl.json",      movements: "./movements_nfl.json" },
+  nfl_preseason: { label: "NFL Preseason", category: "football", todaycard: "./todaycard_nfl_pre.json",  movements: "./movements_nfl_pre.json" }
   // Ejemplo para cuando agreguemos WNBA/Euroleague/NCAAF:
   // wnba: { label: "WNBA", category: "basketball", todaycard: "./todaycard_wnba.json", movements: "./movements_wnba.json" },
 };
@@ -1635,14 +1635,26 @@ function puntoPrincipalRunlineAway(runlineObj, awayTeam){
   return extraerPuntoNumerico(awayEntry[0]);
 }
 
-// Limites de lineas alternas de runline, medidos desde la perspectiva
-// del FAVORITO: direccion normal (favorito da carreras, valor negativo)
-// hasta -4.5; direccion inversa (favorito recibe carreras, valor
-// positivo) hasta +2.5. El equipo dog usa los mismos limites reflejados.
-const ALT_RUNLINE_NORMAL_MAX = 4.5;
-const ALT_RUNLINE_REVERSE_MAX = 2.5;
+// Limites de lineas alternas de spread/runline, por deporte, medidos
+// desde la perspectiva del FAVORITO: direccion normal (favorito da
+// puntos/carreras) y direccion inversa (favorito los recibe). MLB usa
+// un rango angosto porque esa liga NO se recorta del lado de Apps
+// Script (usa procesarMercados sin cap). NPB y NFL ya vienen acotadas
+// desde el backend (limitarAlternas), asi que aca no hace falta
+// filtro adicional - uno angosto cortaria datos validos (ej. un
+// favorito de NFL por -7, donde 4.5 ni siquiera llega a la linea real).
+const ALT_RUNLINE_RANGES = {
+  mlb: { normalMax: 4.5, reverseMax: 2.5 },
+  npb: { normalMax: 999, reverseMax: 999 },
+  nfl: { normalMax: 999, reverseMax: 999 },
+  nfl_preseason: { normalMax: 999, reverseMax: 999 }
+};
 
-function agruparAltRunline(altRunlineObj, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito){
+function rangoAltRunline(sport){
+  return ALT_RUNLINE_RANGES[sport] || ALT_RUNLINE_RANGES.mlb;
+}
+
+function agruparAltRunline(altRunlineObj, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito, sport){
 
   const entries = Object.entries(altRunlineObj || {});
   const awayEntries = [];
@@ -1692,14 +1704,13 @@ function agruparAltRunline(altRunlineObj, awayTeam, homeTeam, primarioAwaySigned
     // signo desde la perspectiva del visitante) - no toda la magnitud,
     // para no tapar la inversa real a ese mismo numero.
     .filter(r => primarioAwaySigned === null || Math.abs(r.point - primarioAwaySigned) > 0.001)
-    // Limite de rango: normal (favorito da carreras) hasta -4.5 /
-    // inversa (favorito recibe carreras) hasta +2.5, reflejado para
-    // el equipo dog.
+    // Limite de rango por deporte (ver ALT_RUNLINE_RANGES arriba)
     .filter(r => {
+      const rango = rangoAltRunline(sport);
       const pointFavorito = awayEsFavorito ? r.point : -r.point;
       return pointFavorito < 0
-        ? Math.abs(pointFavorito) <= ALT_RUNLINE_NORMAL_MAX
-        : pointFavorito <= ALT_RUNLINE_REVERSE_MAX;
+        ? Math.abs(pointFavorito) <= rango.normalMax
+        : pointFavorito <= rango.reverseMax;
     })
     .sort((a, b) => a.point - b.point);
 
@@ -1711,7 +1722,9 @@ function agruparAltRunline(altRunlineObj, awayTeam, homeTeam, primarioAwaySigned
 // (Apps Script ya recorta NPB a 4 magnitudes antes de llegar aca).
 const ALT_TOTALS_RANGES = {
   mlb: { min: 6.5, max: 11.5 },
-  npb: { min: 0, max: 999 } // sin filtro extra - ya viene acotado del backend
+  npb: { min: 0, max: 999 }, // sin filtro extra - ya viene acotado del backend
+  nfl: { min: 0, max: 999 }, // idem - los totales de NFL (30-60) caian fuera del rango de MLB
+  nfl_preseason: { min: 0, max: 999 }
 };
 
 function rangoAltTotals(sport){
@@ -1791,9 +1804,9 @@ function renderAltSection(sectionId, titleText, headerLeft, headerRight, rowsHtm
 
 }
 
-function renderAltRunline(altRunlineObj, gameId, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito){
+function renderAltRunline(altRunlineObj, gameId, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito, sport){
 
-  const groups = agruparAltRunline(altRunlineObj, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito);
+  const groups = agruparAltRunline(altRunlineObj, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito, sport);
 
   if(groups.length === 0) return "";
 
@@ -2084,7 +2097,7 @@ currentGroupHtml += `
     "Alternate " + nombreSpread(game.sport) + "s",
     game.away_team,
     game.home_team,
-    renderAltRunline(game.alt_runline, game.gameId, game.away_team, game.home_team, puntoPrincipalRunlineAway(game.runline, game.away_team), game.favorite === game.away_team)
+    renderAltRunline(game.alt_runline, game.gameId, game.away_team, game.home_team, puntoPrincipalRunlineAway(game.runline, game.away_team), game.favorite === game.away_team, game.sport)
   )}
 
   ${renderAltSection(
@@ -2107,7 +2120,7 @@ currentGroupHtml += `
 
   ${movementHtml ? `<div class="market-title steam">🔥 Movimiento</div>${movementHtml}` : ""}
 
-  ${!renderAltRunline(game.alt_runline, game.gameId, game.away_team, game.home_team, puntoPrincipalRunlineAway(game.runline, game.away_team), game.favorite === game.away_team) && !renderAltTotals(game.alt_totals, game.gameId, puntoPrincipal(game.totals), game.sport) && !movementHtml ? `<div class="time">Sin datos adicionales por ahora.</div>` : ""}
+  ${!renderAltRunline(game.alt_runline, game.gameId, game.away_team, game.home_team, puntoPrincipalRunlineAway(game.runline, game.away_team), game.favorite === game.away_team, game.sport) && !renderAltTotals(game.alt_totals, game.gameId, puntoPrincipal(game.totals), game.sport) && !movementHtml ? `<div class="time">Sin datos adicionales por ahora.</div>` : ""}
 
 </div>
 
