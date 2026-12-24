@@ -1,0 +1,1746 @@
+[
+  {
+    "gameId": "a6555e8b7252dfb32f1817fc8c59ad83",
+    "sport": "nba",
+    "away_team": "San Antonio Spurs",
+    "home_team": "New York Knicks",
+    "commence_time": "2026-12-25T20:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "San Antonio Spurs",
+    "favorite_odds": -178,
+    "underdog": "New York Knicks",
+    "underdog_odds": 173,
+    "moneyline": {
+      "New York Knicks": 173,
+      "San Antonio Spurs": -178
+    },
+    "runline": {
+      "New York Knicks +5": -112,
+      "San Antonio Spurs -5": 100
+    },
+    "totals": {
+      "Over 214.5": -102,
+      "Under 214.5": -110
+    },
+    "alt_runline": {
+      "New York Knicks +4.5": -116,
+      "San Antonio Spurs -4.5": -106,
+      "New York Knicks -10.5": 525,
+      "New York Knicks -9.5": 390,
+      "New York Knicks -8.5": 350,
+      "New York Knicks -7.5": 290,
+      "New York Knicks -6.5": 255,
+      "New York Knicks -5.5": 230,
+      "New York Knicks -4.5": 196,
+      "New York Knicks -3.5": 176,
+      "New York Knicks -2.5": 190,
+      "New York Knicks -1.5": 140,
+      "New York Knicks +1.5": 140,
+      "New York Knicks +2.5": 125,
+      "New York Knicks +3.5": 110,
+      "New York Knicks +5.5": -138,
+      "New York Knicks +6.5": -160,
+      "New York Knicks +7.5": -192,
+      "New York Knicks +8.5": -197,
+      "New York Knicks +9.5": -224,
+      "New York Knicks +10.5": -250,
+      "San Antonio Spurs +10.5": -840,
+      "San Antonio Spurs +9.5": -730,
+      "San Antonio Spurs +8.5": -620,
+      "San Antonio Spurs +7.5": -410,
+      "San Antonio Spurs +6.5": -350,
+      "San Antonio Spurs +5.5": -310,
+      "San Antonio Spurs +4.5": -260,
+      "San Antonio Spurs +3.5": -230,
+      "San Antonio Spurs +2.5": -210,
+      "San Antonio Spurs +1.5": -180,
+      "San Antonio Spurs -1.5": -156,
+      "San Antonio Spurs -2.5": -165,
+      "San Antonio Spurs -3.5": -120,
+      "San Antonio Spurs -5.5": 112,
+      "San Antonio Spurs -6.5": 128,
+      "San Antonio Spurs -7.5": 148,
+      "San Antonio Spurs -8.5": 176,
+      "San Antonio Spurs -9.5": 200,
+      "San Antonio Spurs -10.5": 195,
+      "New York Knicks -0.5": 155,
+      "New York Knicks +0.5": 155,
+      "San Antonio Spurs +0.5": -210,
+      "San Antonio Spurs -0.5": -210,
+      "New York Knicks +4": 100,
+      "New York Knicks +5": -120,
+      "New York Knicks +6": -135,
+      "San Antonio Spurs -4": -130,
+      "San Antonio Spurs -5": -110,
+      "San Antonio Spurs -6": 105
+    },
+    "alt_totals": {
+      "Over 214": -110,
+      "Under 214": -110,
+      "Over 213.5": -113,
+      "Under 213.5": 102,
+      "Over 209.5": -175,
+      "Over 210.5": -150,
+      "Over 211.5": -136,
+      "Over 212.5": -124,
+      "Over 214.5": -104,
+      "Over 215.5": 106,
+      "Over 216.5": 115,
+      "Over 217.5": 123,
+      "Over 218.5": 135,
+      "Over 219.5": 145,
+      "Under 209.5": 152,
+      "Under 210.5": 138,
+      "Under 211.5": 124,
+      "Under 212.5": 112,
+      "Under 214.5": -108,
+      "Under 215.5": -118,
+      "Under 216.5": -132,
+      "Under 217.5": -146,
+      "Under 218.5": -160,
+      "Under 219.5": -175,
+      "Over 213": -125,
+      "Over 215": -105,
+      "Under 213": -105,
+      "Under 215": -125
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [
+      {
+        "point": 105,
+        "over": -110,
+        "under": -110,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 109.5,
+        "over": -102,
+        "under": -110,
+        "team": "San Antonio Spurs"
+      }
+    ],
+    "alt_team_totals": [
+      {
+        "point": 105.5,
+        "over": -105,
+        "under": -104,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 107.5,
+        "over": 120,
+        "under": -140,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 106.5,
+        "over": 105,
+        "under": -122,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 103.5,
+        "over": -145,
+        "under": 130,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 104.5,
+        "over": -125,
+        "under": 112,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 101.5,
+        "over": -200,
+        "under": 178,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 109.5,
+        "over": 156,
+        "under": -190,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 100.5,
+        "over": -225,
+        "under": 205,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 108.5,
+        "over": 138,
+        "under": -166,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 102.5,
+        "over": -175,
+        "under": 152,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 99.5,
+        "over": -275,
+        "under": 245,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 111.5,
+        "over": 130,
+        "under": -160,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 107.5,
+        "over": -142,
+        "under": 116,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 106.5,
+        "over": -165,
+        "under": 136,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 110.5,
+        "over": 112,
+        "under": -136,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 108.5,
+        "over": -122,
+        "under": 100,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 103.5,
+        "over": -270,
+        "under": 215,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 112.5,
+        "over": 152,
+        "under": -185,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 104.5,
+        "over": -220,
+        "under": 184,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 113.5,
+        "over": 180,
+        "under": -210,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 105.5,
+        "over": -194,
+        "under": 158,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 98.5,
+        "over": -300,
+        "under": 280,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 110.5,
+        "over": 180,
+        "under": -225,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 111.5,
+        "over": 210,
+        "under": -270,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 105,
+        "over": -110,
+        "under": -120,
+        "team": "New York Knicks"
+      },
+      {
+        "point": 109.5,
+        "over": -102,
+        "under": -115,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 114.5,
+        "over": 210,
+        "under": -235,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 115.5,
+        "over": 245,
+        "under": -275,
+        "team": "San Antonio Spurs"
+      },
+      {
+        "point": 109,
+        "over": -115,
+        "under": -115,
+        "team": "San Antonio Spurs"
+      }
+    ],
+    "half_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      },
+      "alt_runline": {
+
+      },
+      "alt_totals": {
+
+      },
+      "team_totals": [],
+      "alt_team_totals": []
+    },
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "d60e7fc0690e4dff121a086395e24de4",
+    "sport": "nba",
+    "away_team": "Miami Heat",
+    "home_team": "Boston Celtics",
+    "commence_time": "2026-12-25T22:30:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Boston Celtics",
+    "favorite_odds": -220,
+    "underdog": "Miami Heat",
+    "underdog_odds": 200,
+    "moneyline": {
+      "Boston Celtics": -220,
+      "Miami Heat": 200
+    },
+    "runline": {
+      "Boston Celtics -6.5": -101,
+      "Miami Heat +6.5": -108
+    },
+    "totals": {
+      "Over 226.5": -110,
+      "Under 226.5": -102
+    },
+    "alt_runline": {
+      "Boston Celtics -11.5": 186,
+      "Boston Celtics -10.5": 164,
+      "Boston Celtics -9.5": 140,
+      "Boston Celtics -8.5": 126,
+      "Boston Celtics -7.5": 108,
+      "Boston Celtics -6.5": -110,
+      "Boston Celtics -5.5": -130,
+      "Boston Celtics -4.5": -154,
+      "Boston Celtics -3.5": -180,
+      "Boston Celtics -2.5": -210,
+      "Boston Celtics -1.5": -210,
+      "Boston Celtics +1.5": -275,
+      "Boston Celtics +2.5": -300,
+      "Boston Celtics +3.5": -350,
+      "Boston Celtics +4.5": -390,
+      "Boston Celtics +5.5": -500,
+      "Boston Celtics +6.5": -600,
+      "Boston Celtics +7.5": -750,
+      "Boston Celtics +8.5": -1000,
+      "Boston Celtics +9.5": -1300,
+      "Boston Celtics +10.5": -1600,
+      "Boston Celtics +11.5": -2200,
+      "Miami Heat +11.5": -245,
+      "Miami Heat +10.5": -215,
+      "Miami Heat +9.5": -180,
+      "Miami Heat +8.5": -156,
+      "Miami Heat +7.5": -132,
+      "Miami Heat +6.5": -110,
+      "Miami Heat +5.5": 106,
+      "Miami Heat +4.5": 124,
+      "Miami Heat +3.5": 140,
+      "Miami Heat +2.5": 162,
+      "Miami Heat +1.5": 182,
+      "Miami Heat -1.5": 210,
+      "Miami Heat -2.5": 230,
+      "Miami Heat -3.5": 255,
+      "Miami Heat -4.5": 280,
+      "Miami Heat -5.5": 340,
+      "Miami Heat -6.5": 390,
+      "Miami Heat -7.5": 460,
+      "Miami Heat -8.5": 540,
+      "Miami Heat -9.5": 650,
+      "Miami Heat -10.5": 730,
+      "Miami Heat -11.5": 870,
+      "Boston Celtics -5": -145,
+      "Boston Celtics -6": -125,
+      "Boston Celtics -7": -105,
+      "Boston Celtics -8": 110,
+      "Miami Heat +5": 110,
+      "Miami Heat +6": -105,
+      "Miami Heat +7": -125,
+      "Miami Heat +8": -145
+    },
+    "alt_totals": {
+      "Over 227.5": -105,
+      "Under 227.5": -114,
+      "Over 221.5": -185,
+      "Over 222.5": -165,
+      "Over 223.5": -150,
+      "Over 224.5": -135,
+      "Over 225.5": -125,
+      "Over 226.5": -112,
+      "Over 228.5": 105,
+      "Over 229.5": 115,
+      "Over 230.5": 125,
+      "Over 231.5": 140,
+      "Under 221.5": 156,
+      "Under 222.5": 140,
+      "Under 223.5": 130,
+      "Under 224.5": 118,
+      "Under 225.5": 106,
+      "Under 226.5": -104,
+      "Under 228.5": -124,
+      "Under 229.5": -136,
+      "Under 230.5": -148,
+      "Under 231.5": -165,
+      "Over 225": -130,
+      "Over 226": -120,
+      "Over 227": -110,
+      "Over 228": 100,
+      "Under 225": 100,
+      "Under 226": -110,
+      "Under 227": -120,
+      "Under 228": -130
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [
+      {
+        "point": 116.5,
+        "over": -108,
+        "under": -104,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 110.5,
+        "over": -110,
+        "under": -108,
+        "team": "Miami Heat"
+      }
+    ],
+    "alt_team_totals": [
+      {
+        "point": 111.5,
+        "over": -235,
+        "under": 205,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 121.5,
+        "over": 182,
+        "under": -225,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 115.5,
+        "over": -130,
+        "under": 112,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 112.5,
+        "over": -200,
+        "under": 176,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 120.5,
+        "over": 156,
+        "under": -190,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 114.5,
+        "over": -150,
+        "under": 130,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 117.5,
+        "over": 100,
+        "under": -120,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 113.5,
+        "over": -175,
+        "under": 152,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 119.5,
+        "over": 134,
+        "under": -164,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 118.5,
+        "over": 116,
+        "under": -140,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 111.5,
+        "over": 102,
+        "under": -124,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 107.5,
+        "over": -175,
+        "under": 144,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 108.5,
+        "over": -150,
+        "under": 124,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 114.5,
+        "over": 160,
+        "under": -190,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 112.5,
+        "over": 120,
+        "under": -145,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 109.5,
+        "over": -130,
+        "under": 108,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 105.5,
+        "over": -235,
+        "under": 196,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 113.5,
+        "over": 140,
+        "under": -165,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 115.5,
+        "over": 186,
+        "under": -225,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 106.5,
+        "over": -210,
+        "under": 168,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 110.5,
+        "over": -275,
+        "under": 240,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 116.5,
+        "over": -108,
+        "under": -104,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 122.5,
+        "over": 210,
+        "under": -270,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 116,
+        "over": -120,
+        "under": -110,
+        "team": "Boston Celtics"
+      },
+      {
+        "point": 104.5,
+        "over": -275,
+        "under": 230,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 110.5,
+        "over": -110,
+        "under": -108,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 116.5,
+        "over": 215,
+        "under": -250,
+        "team": "Miami Heat"
+      },
+      {
+        "point": 110,
+        "over": -120,
+        "under": -110,
+        "team": "Miami Heat"
+      }
+    ],
+    "half_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      },
+      "alt_runline": {
+
+      },
+      "alt_totals": {
+
+      },
+      "team_totals": [],
+      "alt_team_totals": []
+    },
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "dfd908bad3a3bfcae9e08bf128273b18",
+    "sport": "nba",
+    "away_team": "Philadelphia 76ers",
+    "home_team": "Los Angeles Lakers",
+    "commence_time": "2026-12-26T01:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Los Angeles Lakers",
+    "favorite_odds": -149,
+    "underdog": "Philadelphia 76ers",
+    "underdog_odds": 143,
+    "moneyline": {
+      "Los Angeles Lakers": -149,
+      "Philadelphia 76ers": 143
+    },
+    "runline": {
+      "Los Angeles Lakers -4": -104,
+      "Philadelphia 76ers +4": -108
+    },
+    "totals": {
+      "Over 223": -107,
+      "Under 223": -107
+    },
+    "alt_runline": {
+      "Los Angeles Lakers -3.5": -106,
+      "Philadelphia 76ers +3.5": -108,
+      "Los Angeles Lakers -8.5": 196,
+      "Los Angeles Lakers -7.5": 172,
+      "Los Angeles Lakers -6.5": 140,
+      "Los Angeles Lakers -5.5": 126,
+      "Los Angeles Lakers -4.5": 108,
+      "Los Angeles Lakers -2.5": -120,
+      "Los Angeles Lakers -1.5": -150,
+      "Los Angeles Lakers +1.5": -156,
+      "Los Angeles Lakers +2.5": -174,
+      "Los Angeles Lakers +3.5": -194,
+      "Los Angeles Lakers +4.5": -225,
+      "Los Angeles Lakers +5.5": -255,
+      "Los Angeles Lakers +6.5": -300,
+      "Los Angeles Lakers +7.5": -335,
+      "Los Angeles Lakers +8.5": -390,
+      "Philadelphia 76ers +8.5": -260,
+      "Philadelphia 76ers +7.5": -225,
+      "Philadelphia 76ers +6.5": -180,
+      "Philadelphia 76ers +5.5": -156,
+      "Philadelphia 76ers +4.5": -132,
+      "Philadelphia 76ers +2.5": 105,
+      "Philadelphia 76ers +1.5": 118,
+      "Philadelphia 76ers -1.5": 140,
+      "Philadelphia 76ers -2.5": 136,
+      "Philadelphia 76ers -3.5": 150,
+      "Philadelphia 76ers -4.5": 172,
+      "Philadelphia 76ers -5.5": 192,
+      "Philadelphia 76ers -6.5": 220,
+      "Philadelphia 76ers -7.5": 245,
+      "Philadelphia 76ers -8.5": 280,
+      "Los Angeles Lakers +0.5": -182,
+      "Los Angeles Lakers -0.5": -182,
+      "Philadelphia 76ers -0.5": 135,
+      "Philadelphia 76ers +0.5": 135,
+      "Los Angeles Lakers -2": -145,
+      "Los Angeles Lakers -3": -125,
+      "Los Angeles Lakers -4": -105,
+      "Los Angeles Lakers -5": 110,
+      "Philadelphia 76ers +2": 110,
+      "Philadelphia 76ers +3": -105,
+      "Philadelphia 76ers +4": -125,
+      "Philadelphia 76ers +5": -145
+    },
+    "alt_totals": {
+      "Over 221.5": -120,
+      "Under 221.5": 105,
+      "Over 223.5": 100,
+      "Under 223.5": -113,
+      "Over 222.5": -110,
+      "Under 222.5": -105,
+      "Over 218.5": -160,
+      "Over 219.5": -145,
+      "Over 220.5": -132,
+      "Over 224.5": 110,
+      "Over 225.5": 122,
+      "Over 226.5": 134,
+      "Over 227.5": 148,
+      "Under 218.5": 140,
+      "Under 219.5": 125,
+      "Under 220.5": 115,
+      "Under 224.5": -125,
+      "Under 225.5": -135,
+      "Under 226.5": -150,
+      "Under 227.5": -165,
+      "Over 222": -130,
+      "Over 223": -120,
+      "Over 224": -110,
+      "Over 225": 100,
+      "Under 222": 100,
+      "Under 223": -110,
+      "Under 224": -120,
+      "Under 225": -130
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [
+      {
+        "point": 112.5,
+        "over": -106,
+        "under": -108,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 110,
+        "over": -110,
+        "under": -110,
+        "team": "Philadelphia 76ers"
+      }
+    ],
+    "alt_team_totals": [
+      {
+        "point": 113,
+        "over": -115,
+        "under": -115,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 113.5,
+        "over": 108,
+        "under": -130,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 110.5,
+        "over": -108,
+        "under": -110,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 106.5,
+        "over": -270,
+        "under": 210,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 107.5,
+        "over": -230,
+        "under": 182,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 108.5,
+        "over": -194,
+        "under": 158,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 109.5,
+        "over": -166,
+        "under": 136,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 110.5,
+        "over": -142,
+        "under": 116,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 111.5,
+        "over": -124,
+        "under": 102,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 112.5,
+        "over": -108,
+        "under": -108,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 114.5,
+        "over": 126,
+        "under": -145,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 115.5,
+        "over": 146,
+        "under": -165,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 116.5,
+        "over": 170,
+        "under": -190,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 117.5,
+        "over": 196,
+        "under": -220,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 118.5,
+        "over": 225,
+        "under": -250,
+        "team": "Los Angeles Lakers"
+      },
+      {
+        "point": 103.5,
+        "over": -295,
+        "under": 250,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 104.5,
+        "over": -250,
+        "under": 215,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 105.5,
+        "over": -210,
+        "under": 188,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 106.5,
+        "over": -190,
+        "under": 164,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 107.5,
+        "over": -160,
+        "under": 140,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 108.5,
+        "over": -140,
+        "under": 122,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 109.5,
+        "over": -118,
+        "under": 104,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 111.5,
+        "over": 106,
+        "under": -130,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 112.5,
+        "over": 125,
+        "under": -150,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 113.5,
+        "over": 142,
+        "under": -174,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 114.5,
+        "over": 166,
+        "under": -205,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 115.5,
+        "over": 192,
+        "under": -240,
+        "team": "Philadelphia 76ers"
+      },
+      {
+        "point": 116.5,
+        "over": 220,
+        "under": -280,
+        "team": "Philadelphia 76ers"
+      }
+    ],
+    "half_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      },
+      "alt_runline": {
+
+      },
+      "alt_totals": {
+
+      },
+      "team_totals": [],
+      "alt_team_totals": []
+    },
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "2b7218aa25cf98318a40e6f2469a5c5d",
+    "sport": "nba",
+    "away_team": "Oklahoma City Thunder",
+    "home_team": "Minnesota Timberwolves",
+    "commence_time": "2026-12-26T04:00:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Minnesota Timberwolves",
+    "favorite_odds": -214,
+    "underdog": "Oklahoma City Thunder",
+    "underdog_odds": 188,
+    "moneyline": {
+      "Minnesota Timberwolves": -214,
+      "Oklahoma City Thunder": 188
+    },
+    "runline": {
+      "Minnesota Timberwolves -5.5": -106,
+      "Oklahoma City Thunder +5.5": -106
+    },
+    "totals": {
+      "Over 225.5": -102,
+      "Under 225.5": -107
+    },
+    "alt_runline": {
+      "Minnesota Timberwolves -6": -105,
+      "Oklahoma City Thunder +6": -115,
+      "Minnesota Timberwolves -6.5": 104,
+      "Oklahoma City Thunder +6.5": -128,
+      "Minnesota Timberwolves -10.5": 182,
+      "Minnesota Timberwolves -9.5": 162,
+      "Minnesota Timberwolves -8.5": 140,
+      "Minnesota Timberwolves -7.5": 108,
+      "Minnesota Timberwolves -5.5": -120,
+      "Minnesota Timberwolves -4.5": -130,
+      "Minnesota Timberwolves -3.5": -150,
+      "Minnesota Timberwolves -2.5": -170,
+      "Minnesota Timberwolves -1.5": -210,
+      "Minnesota Timberwolves +1.5": -225,
+      "Minnesota Timberwolves +2.5": -250,
+      "Minnesota Timberwolves +3.5": -290,
+      "Minnesota Timberwolves +4.5": -320,
+      "Minnesota Timberwolves +5.5": -370,
+      "Minnesota Timberwolves +6.5": -410,
+      "Minnesota Timberwolves +7.5": -625,
+      "Minnesota Timberwolves +8.5": -650,
+      "Minnesota Timberwolves +9.5": -800,
+      "Minnesota Timberwolves +10.5": -950,
+      "Oklahoma City Thunder +10.5": -240,
+      "Oklahoma City Thunder +9.5": -210,
+      "Oklahoma City Thunder +8.5": -180,
+      "Oklahoma City Thunder +7.5": -134,
+      "Oklahoma City Thunder +5.5": -110,
+      "Oklahoma City Thunder +4.5": 106,
+      "Oklahoma City Thunder +3.5": 122,
+      "Oklahoma City Thunder +2.5": 140,
+      "Oklahoma City Thunder +1.5": 160,
+      "Oklahoma City Thunder -1.5": 185,
+      "Oklahoma City Thunder -2.5": 188,
+      "Oklahoma City Thunder -3.5": 215,
+      "Oklahoma City Thunder -4.5": 235,
+      "Oklahoma City Thunder -5.5": 300,
+      "Oklahoma City Thunder -6.5": 290,
+      "Oklahoma City Thunder -7.5": 380,
+      "Oklahoma City Thunder -8.5": 430,
+      "Oklahoma City Thunder -9.5": 480,
+      "Oklahoma City Thunder -10.5": 540,
+      "Minnesota Timberwolves +0.5": -235,
+      "Minnesota Timberwolves -0.5": -235,
+      "Oklahoma City Thunder -0.5": 170,
+      "Oklahoma City Thunder +0.5": 170,
+      "Minnesota Timberwolves -4": -150,
+      "Minnesota Timberwolves -5": -130,
+      "Minnesota Timberwolves -7": 105,
+      "Oklahoma City Thunder +4": 115,
+      "Oklahoma City Thunder +5": 100,
+      "Oklahoma City Thunder +7": -135
+    },
+    "alt_totals": {
+      "Over 220.5": -174,
+      "Over 221.5": -160,
+      "Over 222.5": -144,
+      "Over 223.5": -130,
+      "Over 224.5": -118,
+      "Over 225.5": -108,
+      "Over 226.5": 100,
+      "Over 227.5": 112,
+      "Over 228.5": 124,
+      "Over 229.5": 134,
+      "Over 230.5": 148,
+      "Under 220.5": 143,
+      "Under 221.5": 130,
+      "Under 222.5": 123,
+      "Under 223.5": 112,
+      "Under 224.5": 102,
+      "Under 225.5": -107,
+      "Under 226.5": -117,
+      "Under 227.5": -129,
+      "Under 228.5": -139,
+      "Under 229.5": -155,
+      "Under 230.5": -175,
+      "Over 224": -130,
+      "Over 225": -120,
+      "Over 226": -110,
+      "Over 227": 100,
+      "Under 224": 100,
+      "Under 225": -110,
+      "Under 226": -120,
+      "Under 227": -130
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [
+      {
+        "point": 115.5,
+        "over": -106,
+        "under": -110,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 110,
+        "over": -115,
+        "under": -105,
+        "team": "Oklahoma City Thunder"
+      }
+    ],
+    "alt_team_totals": [
+      {
+        "point": 118.5,
+        "over": 148,
+        "under": -184,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 116.5,
+        "over": 110,
+        "under": -134,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 111.5,
+        "over": -194,
+        "under": 158,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 119.5,
+        "over": 172,
+        "under": -210,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 117.5,
+        "over": 128,
+        "under": -154,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 120.5,
+        "over": 200,
+        "under": -235,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 113.5,
+        "over": -144,
+        "under": 118,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 110.5,
+        "over": -225,
+        "under": 184,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 114.5,
+        "over": -124,
+        "under": 102,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 112.5,
+        "over": -165,
+        "under": 136,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 110.5,
+        "over": -102,
+        "under": -112,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 107.5,
+        "over": -165,
+        "under": 138,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 111.5,
+        "over": 106,
+        "under": -130,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 109.5,
+        "over": -124,
+        "under": 102,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 113.5,
+        "over": 142,
+        "under": -174,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 115.5,
+        "over": 190,
+        "under": -235,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 108.5,
+        "over": -144,
+        "under": 118,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 105.5,
+        "over": -220,
+        "under": 186,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 112.5,
+        "over": 124,
+        "under": -150,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 106.5,
+        "over": -190,
+        "under": 160,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 114.5,
+        "over": 164,
+        "under": -205,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 108.5,
+        "over": -300,
+        "under": 250,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 109.5,
+        "over": -270,
+        "under": 215,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 115.5,
+        "over": -106,
+        "under": -110,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 121.5,
+        "over": 230,
+        "under": -275,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 122.5,
+        "over": 270,
+        "under": -325,
+        "team": "Minnesota Timberwolves"
+      },
+      {
+        "point": 103.5,
+        "over": -300,
+        "under": 245,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 104.5,
+        "over": -250,
+        "under": 215,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 116.5,
+        "over": 215,
+        "under": -280,
+        "team": "Oklahoma City Thunder"
+      },
+      {
+        "point": 110,
+        "over": -115,
+        "under": -115,
+        "team": "Oklahoma City Thunder"
+      }
+    ],
+    "half_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      },
+      "alt_runline": {
+
+      },
+      "alt_totals": {
+
+      },
+      "team_totals": [],
+      "alt_team_totals": []
+    },
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  },
+  {
+    "gameId": "85a2379bc49135f2759709e55af0c4c6",
+    "sport": "nba",
+    "away_team": "Denver Nuggets",
+    "home_team": "Golden State Warriors",
+    "commence_time": "2026-12-26T06:30:00.000Z",
+    "status": "scheduled",
+    "is_live": false,
+    "favorite": "Denver Nuggets",
+    "favorite_odds": -146,
+    "underdog": "Golden State Warriors",
+    "underdog_odds": 135,
+    "moneyline": {
+      "Denver Nuggets": -146,
+      "Golden State Warriors": 135
+    },
+    "runline": {
+      "Denver Nuggets -3.5": -105,
+      "Golden State Warriors +3.5": -106
+    },
+    "totals": {
+      "Over 236.5": -110,
+      "Under 236.5": -102
+    },
+    "alt_runline": {
+      "Denver Nuggets -3": -125,
+      "Golden State Warriors +3": -105,
+      "Denver Nuggets -2.5": -122,
+      "Golden State Warriors +2.5": 102,
+      "Denver Nuggets +8.5": -400,
+      "Denver Nuggets +7.5": -350,
+      "Denver Nuggets +6.5": -300,
+      "Denver Nuggets +5.5": -260,
+      "Denver Nuggets +4.5": -225,
+      "Denver Nuggets +3.5": -200,
+      "Denver Nuggets +2.5": -178,
+      "Denver Nuggets +1.5": -160,
+      "Denver Nuggets -1.5": -150,
+      "Denver Nuggets -3.5": -110,
+      "Denver Nuggets -4.5": 104,
+      "Denver Nuggets -5.5": 118,
+      "Denver Nuggets -6.5": 132,
+      "Denver Nuggets -7.5": 154,
+      "Denver Nuggets -8.5": 182,
+      "Golden State Warriors -8.5": 285,
+      "Golden State Warriors -7.5": 255,
+      "Golden State Warriors -6.5": 220,
+      "Golden State Warriors -5.5": 196,
+      "Golden State Warriors -4.5": 172,
+      "Golden State Warriors -3.5": 154,
+      "Golden State Warriors -2.5": 138,
+      "Golden State Warriors -1.5": 135,
+      "Golden State Warriors +1.5": 117,
+      "Golden State Warriors +3.5": -110,
+      "Golden State Warriors +4.5": -128,
+      "Golden State Warriors +5.5": -146,
+      "Golden State Warriors +6.5": -166,
+      "Golden State Warriors +7.5": -200,
+      "Golden State Warriors +8.5": -240,
+      "Denver Nuggets -0.5": -165,
+      "Denver Nuggets +0.5": -165,
+      "Golden State Warriors +0.5": 132,
+      "Golden State Warriors -0.5": 132,
+      "Denver Nuggets -2": -145,
+      "Denver Nuggets -4": -105,
+      "Denver Nuggets -5": 110,
+      "Golden State Warriors +2": 110,
+      "Golden State Warriors +4": -125,
+      "Golden State Warriors +5": -145
+    },
+    "alt_totals": {
+      "Over 235.5": -113,
+      "Under 235.5": 105,
+      "Over 237.5": 105,
+      "Under 237.5": -120,
+      "Over 232.5": -148,
+      "Over 233.5": -136,
+      "Over 234.5": -124,
+      "Over 236.5": -105,
+      "Over 238.5": 114,
+      "Over 239.5": 126,
+      "Over 240.5": 136,
+      "Under 232.5": 140,
+      "Under 233.5": 125,
+      "Under 234.5": 115,
+      "Under 236.5": -105,
+      "Under 238.5": -125,
+      "Under 239.5": -135,
+      "Under 240.5": -150,
+      "Over 236": -130,
+      "Over 237": -120,
+      "Over 238": -110,
+      "Over 239": 100,
+      "Under 236": 100,
+      "Under 237": -110,
+      "Under 238": -120,
+      "Under 239": -130
+    },
+    "innings_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "innings_5": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      }
+    },
+    "team_totals": [
+      {
+        "point": 120,
+        "over": -110,
+        "under": -110,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 117.5,
+        "over": 102,
+        "under": -112,
+        "team": "Golden State Warriors"
+      }
+    ],
+    "alt_team_totals": [
+      {
+        "point": 119.5,
+        "over": -108,
+        "under": -108,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 116.5,
+        "over": -170,
+        "under": 140,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 120.5,
+        "over": 108,
+        "under": -130,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 123.5,
+        "over": 166,
+        "under": -190,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 122.5,
+        "over": 144,
+        "under": -165,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 115.5,
+        "over": -198,
+        "under": 160,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 117.5,
+        "over": -146,
+        "under": 120,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 118.5,
+        "over": -126,
+        "under": 104,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 121.5,
+        "over": 124,
+        "under": -145,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 114.5,
+        "over": -235,
+        "under": 186,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 113.5,
+        "over": -275,
+        "under": 215,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 115.5,
+        "over": -136,
+        "under": 112,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 121.5,
+        "over": 166,
+        "under": -205,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 112.5,
+        "over": -205,
+        "under": 168,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 114.5,
+        "over": -154,
+        "under": 126,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 111.5,
+        "over": -245,
+        "under": 194,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 120.5,
+        "over": 146,
+        "under": -178,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 113.5,
+        "over": -178,
+        "under": 146,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 119.5,
+        "over": 126,
+        "under": -154,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 118.5,
+        "over": 110,
+        "under": -134,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 116.5,
+        "over": -118,
+        "under": -104,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 124.5,
+        "over": 192,
+        "under": -220,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 125.5,
+        "over": 220,
+        "under": -250,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 126.5,
+        "over": 250,
+        "under": -295,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 120,
+        "over": -115,
+        "under": -115,
+        "team": "Denver Nuggets"
+      },
+      {
+        "point": 110.5,
+        "over": -290,
+        "under": 220,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 117.5,
+        "over": -104,
+        "under": -112,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 122.5,
+        "over": 190,
+        "under": -235,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 123.5,
+        "over": 215,
+        "under": -275,
+        "team": "Golden State Warriors"
+      },
+      {
+        "point": 124.5,
+        "over": 245,
+        "under": -300,
+        "team": "Golden State Warriors"
+      }
+    ],
+    "half_1": {
+      "moneyline": {
+
+      },
+      "runline": {
+
+      },
+      "totals": {
+
+      },
+      "alt_runline": {
+
+      },
+      "alt_totals": {
+
+      },
+      "team_totals": [],
+      "alt_team_totals": []
+    },
+    "player_props": {
+      "hits": [],
+      "hr": [],
+      "rbi": [],
+      "bases": []
+    },
+    "pitcher_props": {
+      "strikeouts": [],
+      "outs": [],
+      "earned_runs": [],
+      "hits_allowed": []
+    }
+  }
+]
