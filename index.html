@@ -991,8 +991,10 @@ body{
 const LEAGUES = {
   mlb:           { label: "MLB",           category: "baseball", todaycard: "./todaycard.json",          movements: "./movements.json" },
   npb:           { label: "NPB (Japan)",   category: "baseball", todaycard: "./todaycard_npb.json",      movements: "./movements_npb.json" },
-  nfl:           { label: "NFL Week 9",           category: "football", todaycard: "./todaycard_nfl.json",      movements: "./movements_nfl.json" },
-  nfl_preseason: { label: "NFL Preseason", category: "football", todaycard: "./todaycard_nfl_pre.json",  movements: "./movements_nfl_pre.json" }
+  nfl:           { label: "NFL",           category: "football", todaycard: "./todaycard_nfl.json",      movements: "./movements_nfl.json" },
+  nfl_preseason: { label: "NFL Preseason", category: "football", todaycard: "./todaycard_nfl_pre.json",  movements: "./movements_nfl_pre.json" },
+  nba:           { label: "NBA",             category: "basketball", todaycard: "./todaycard_nba.json",    movements: "./movements_nba.json" },
+  ncaab:         { label: "NCAA Basketball", category: "basketball", todaycard: "./todaycard_ncaab.json",  movements: "./movements_ncaab.json" }
   // Ejemplo para cuando agreguemos WNBA/Euroleague/NCAAF:
   // wnba: { label: "WNBA", category: "basketball", todaycard: "./todaycard_wnba.json", movements: "./movements_wnba.json" },
 };
@@ -1075,6 +1077,19 @@ function esBeisbol(sport){
   const liga = LEAGUES[sport];
   const categoria = liga ? liga.category : "baseball";
   return categoria === "baseball";
+}
+
+// Team totals existen en beisbol y basketball (NFL: pendiente).
+function tieneTeamTotals(sport){
+  const liga = LEAGUES[sport];
+  const categoria = liga ? liga.category : "baseball";
+  return categoria === "baseball" || categoria === "basketball";
+}
+
+// Mercados de 1st half (basketball por ahora).
+function tienePrimeraMitad(sport){
+  const liga = LEAGUES[sport];
+  return !!liga && liga.category === "basketball";
 }
 
 let currentSport = "mlb";
@@ -1647,7 +1662,9 @@ const ALT_RUNLINE_RANGES = {
   mlb: { normalMax: 4.5, reverseMax: 2.5 },
   npb: { normalMax: 999, reverseMax: 999 },
   nfl: { normalMax: 999, reverseMax: 999 },
-  nfl_preseason: { normalMax: 999, reverseMax: 999 }
+  nfl_preseason: { normalMax: 999, reverseMax: 999 },
+  nba: { normalMax: 999, reverseMax: 999 },
+  ncaab: { normalMax: 999, reverseMax: 999 }
 };
 
 function rangoAltRunline(sport){
@@ -1724,7 +1741,9 @@ const ALT_TOTALS_RANGES = {
   mlb: { min: 6.5, max: 11.5 },
   npb: { min: 0, max: 999 }, // sin filtro extra - ya viene acotado del backend
   nfl: { min: 0, max: 999 }, // idem - los totales de NFL (30-60) caian fuera del rango de MLB
-  nfl_preseason: { min: 0, max: 999 }
+  nfl_preseason: { min: 0, max: 999 },
+  nba: { min: 0, max: 999 }, // totales de NBA/NCAAB (120-250) tambien fuera del rango de MLB
+  ncaab: { min: 0, max: 999 }
 };
 
 function rangoAltTotals(sport){
@@ -1804,7 +1823,7 @@ function renderAltSection(sectionId, titleText, headerLeft, headerRight, rowsHtm
 
 }
 
-function renderAltRunline(altRunlineObj, gameId, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito, sport){
+function renderAltRunline(altRunlineObj, gameId, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito, sport, etiqueta){
 
   const groups = agruparAltRunline(altRunlineObj, awayTeam, homeTeam, primarioAwaySigned, awayEsFavorito, sport);
 
@@ -1814,12 +1833,12 @@ function renderAltRunline(altRunlineObj, gameId, awayTeam, homeTeam, primarioAwa
     g.away, g.home,
     g.away ? extraerPunto(g.away.label, awayTeam) : "",
     g.home ? extraerPunto(g.home.label, homeTeam) : "",
-    gameId, "ALT_RUNLINE"
+    gameId, etiqueta || "ALT_RUNLINE"
   )).join("");
 
 }
 
-function renderAltTotals(altTotalsObj, gameId, puntoPrimario, sport){
+function renderAltTotals(altTotalsObj, gameId, puntoPrimario, sport, etiqueta){
 
   const groups = agruparAltTotals(altTotalsObj, puntoPrimario, sport);
 
@@ -1829,7 +1848,7 @@ function renderAltTotals(altTotalsObj, gameId, puntoPrimario, sport){
     g.over, g.under,
     g.over ? g.over.label : "",
     g.under ? g.under.label : "",
-    gameId, "ALT_TOTALS"
+    gameId, etiqueta || "ALT_TOTALS"
   )).join("");
 
 }
@@ -1923,23 +1942,100 @@ function renderPeriodSection(sectionId, titleText, periodData, gameId, marketPre
 
 }
 
+// Bloque de team totals (principal + alternas) reutilizable: sirve
+// para el partido completo y para 1st half. "etiqueta" es el nombre de
+// mercado que usa la boleta (TEAM_TOTALS / TEAM_TOTALS_1H); las alternas
+// usan la misma con prefijo ALT_.
+function renderTeamTotalsBlock(rows, altRows, gameId, idBase, sufijoTitulo, etiqueta){
+
+  const principal = renderCollapsibleSection(
+    idBase,
+    "Team Totals" + sufijoTitulo,
+    renderSubjectPropList(rows, gameId, etiqueta, "team")
+  );
+
+  const alternas = renderCollapsibleSection(
+    idBase + "-alt",
+    "Alternate Team Totals" + sufijoTitulo,
+    renderSubjectPropList(altRows, gameId, "ALT_" + etiqueta, "team")
+  );
+
+  return principal + alternas;
+
+}
+
 function renderTeamTotalsSection(game){
+  return renderTeamTotalsBlock(
+    game.team_totals, game.alt_team_totals, game.gameId,
+    "teamtotals-" + game.gameId, "", "TEAM_TOTALS"
+  );
+}
 
-  const rows = game.team_totals || [];
-  if(rows.length === 0) return "";
+// Seccion "1st Half" (basketball): moneyline/spread/total de la mitad,
+// sus alternas y sus team totals, todo dentro de una seccion colapsable.
+function renderHalfSection(game){
 
-  const sectionId = "teamtotals-" + game.gameId;
-  const abierta = seccionEstaAbierta(sectionId, false);
+  const h = game.half_1;
+  if(!h) return "";
 
-  return `
-    <div class="market-title alt-toggle" onclick="toggleSection('${sectionId}')">
-      <span id="${sectionId}-arrow">${abierta ? "▾" : "▸"}</span> Team Totals
-    </div>
-    <div class="expand-panel alt-section" id="${sectionId}" style="display:${abierta ? "block" : "none"};">
-      ${renderSubjectPropList(rows, game.gameId, "TEAM_TOTALS", "team")}
-    </div>
-  `;
+  const id = game.gameId;
+  const spread = nombreSpread(game.sport);
 
+  const subTitulo = (texto) =>
+    `<div style="color:#9aa0a6;font-size:11px;font-weight:bold;text-transform:uppercase;margin-top:8px;">${texto}</div>`;
+
+  const ml = renderPeriodPairs(h.moneyline, id, "H1_ML");
+  const sp = renderPeriodPairs(h.runline, id, "H1_SPREAD");
+  const tot = renderPeriodPairs(h.totals, id, "H1_TOT");
+
+  const principales =
+    (ml ? subTitulo("Moneyline") + ml : "") +
+    (sp ? subTitulo(spread) + sp : "") +
+    (tot ? subTitulo("Total") + tot : "");
+
+  const altSpread = renderAltSection(
+    "alt1hspread-" + id,
+    "Alternate " + spread + "s (1H)",
+    game.away_team,
+    game.home_team,
+    renderAltRunline(
+      h.alt_runline, id, game.away_team, game.home_team,
+      puntoPrincipalRunlineAway(h.runline, game.away_team),
+      game.favorite === game.away_team, game.sport, "ALT_SPREAD_1H"
+    )
+  );
+
+  const altTotals = renderAltSection(
+    "alt1htotals-" + id,
+    "Alternate Totals (1H)",
+    "Over",
+    "Under",
+    renderAltTotals(h.alt_totals, id, puntoPrincipal(h.totals), game.sport, "ALT_TOTALS_1H")
+  );
+
+  const teamTotals = renderTeamTotalsBlock(
+    h.team_totals, h.alt_team_totals, id, "tt1h-" + id, " (1H)", "TEAM_TOTALS_1H"
+  );
+
+  const contenido = principales + altSpread + altTotals + teamTotals;
+  if(!contenido) return "";
+
+  return renderCollapsibleSection("half1-" + id, "1st Half", contenido);
+
+}
+
+// True si el partido tiene algo extra para mostrar ademas de las
+// alternas (team totals, 1st half, innings) - evita el cartel "Sin datos
+// adicionales" cuando en realidad si hay secciones con datos.
+function tieneDatosExtra(game){
+  const lleno = (o) => !!o && Object.keys(o).length > 0;
+  const h = game.half_1 || {};
+  return (game.team_totals || []).length > 0 ||
+    (game.alt_team_totals || []).length > 0 ||
+    lleno(h.moneyline) || lleno(h.runline) || lleno(h.totals) ||
+    lleno(h.alt_runline) || lleno(h.alt_totals) ||
+    (h.team_totals || []).length > 0 ||
+    lleno((game.innings_1 || {}).moneyline) || lleno((game.innings_5 || {}).moneyline);
 }
 
 // Botones de filtro (Hits/HR/RBI o Strikeouts/Outs/Earned Runs) que
@@ -2112,7 +2208,9 @@ currentGroupHtml += `
 
   ${esBeisbol(game.sport) ? renderPeriodSection("inning5-" + game.gameId, "1st 5 Innings", game.innings_5, game.gameId, "INN5") : ""}
 
-  ${esBeisbol(game.sport) ? renderTeamTotalsSection(game) : ""}
+  ${tieneTeamTotals(game.sport) ? renderTeamTotalsSection(game) : ""}
+
+  ${tienePrimeraMitad(game.sport) ? renderHalfSection(game) : ""}
 
   ${esBeisbol(game.sport) ? renderPlayerPropsSection(game) : ""}
 
@@ -2120,7 +2218,7 @@ currentGroupHtml += `
 
   ${movementHtml ? `<div class="market-title steam">🔥 Movimiento</div>${movementHtml}` : ""}
 
-  ${!renderAltRunline(game.alt_runline, game.gameId, game.away_team, game.home_team, puntoPrincipalRunlineAway(game.runline, game.away_team), game.favorite === game.away_team, game.sport) && !renderAltTotals(game.alt_totals, game.gameId, puntoPrincipal(game.totals), game.sport) && !movementHtml ? `<div class="time">Sin datos adicionales por ahora.</div>` : ""}
+  ${!renderAltRunline(game.alt_runline, game.gameId, game.away_team, game.home_team, puntoPrincipalRunlineAway(game.runline, game.away_team), game.favorite === game.away_team, game.sport) && !renderAltTotals(game.alt_totals, game.gameId, puntoPrincipal(game.totals), game.sport) && !tieneDatosExtra(game) && !movementHtml ? `<div class="time">Sin datos adicionales por ahora.</div>` : ""}
 
 </div>
 
